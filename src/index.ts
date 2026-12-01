@@ -326,16 +326,19 @@ async function main(): Promise<number> {
   console.log(`🤖 7d AI-related items: ${items7dAi.length} / ${items7dAll.length}`);
 
   let titleCache = await loadTitleCache(titleCachePath);
-  console.log('🌐 Adding bilingual fields...');
-  const bilingualResult = await addBilingualFields(
-    items7dAi,
-    items7dAll,
-    titleCache,
-    translateMaxNew
-  );
-  const items7dAiFinal = bilingualResult.itemsAi;
-  const items7dAllFinal = bilingualResult.itemsAll;
-  titleCache = bilingualResult.cache;
+  // console.log('🌐 Adding bilingual fields...');
+  // const bilingualResult = await addBilingualFields(
+  //   items7dAi,
+  //   items7dAll,
+  //   titleCache,
+  //   translateMaxNew
+  // );
+  // const items7dAiFinal = bilingualResult.itemsAi;
+  // const items7dAllFinal = bilingualResult.itemsAll;
+  // titleCache = bilingualResult.cache;
+
+  const items7dAiFinal = items7dAi;
+  const items7dAllFinal = items7dAll;
 
   const windowStart24h = new Date(now.getTime() - windowHours * 60 * 60 * 1000);
   const items24hAll = items7dAllFinal.filter((item) => {
