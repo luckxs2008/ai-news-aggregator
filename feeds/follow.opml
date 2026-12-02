@@ -5,63 +5,44 @@
   </head>
   <body>
     <outline text="AI 官方博客">
-      <outline text="OpenAI News" title="OpenAI News" type="rss" xmlUrl="https://openai.com/news/rss.xml"/>
-      <outline text="Google DeepMind Blog" title="Google DeepMind Blog" type="rss" xmlUrl="https://deepmind.google/blog/rss.xml"/>
-      <outline text="Google Research Blog" title="Google Research Blog" type="rss" xmlUrl="https://research.google/blog/rss/"/>
-      <outline text="AWS ML Blog" title="AWS ML Blog" type="rss" xmlUrl="https://aws.amazon.com/blogs/machine-learning/feed/"/>
-      <outline text="LangChain Blog" title="LangChain Blog" type="rss" xmlUrl="https://blog.langchain.dev/rss/"/>
-      <outline text="Hugging Face Blog" title="Hugging Face Blog" type="rss" xmlUrl="https://huggingface.co/blog/feed.xml"/>
-      <outline text="HuggingFace Papers" title="HuggingFace Papers" type="rss" xmlUrl="https://huggingface.co/papers/rss"/>
-      <outline text="Apple ML Research" title="Apple ML Research" type="rss" xmlUrl="https://machinelearning.apple.com/rss"/>
-      <outline text="Meta AI Blog" title="Meta AI Blog" type="rss" xmlUrl="https://ai.meta.com/blog/rss/"/>
-      <outline text="NVIDIA AI Blog" title="NVIDIA AI Blog" type="rss" xmlUrl="https://www.nvidia.com/en-us/ai-data-science/news/rss/"/>
-      <outline text="Cohere Blog" title="Cohere Blog" type="rss" xmlUrl="https://cohere.com/blog/rss.xml"/>
+      <outline text="OpenAI News" title="OpenAI News" type="rss" xmlUrl="https://openai.com/news/rss.xml" description="★★★ 高 | OpenAI 官方新闻，GPT/新模型/API 发布的第一手来源"/>
+      <outline text="Google DeepMind Blog" title="Google DeepMind Blog" type="rss" xmlUrl="https://deepmind.google/blog/rss.xml" description="★★★ 高 | DeepMind 官方博，Gemini 与前沿研究发布"/>
+      <outline text="Google Research Blog" title="Google Research Blog" type="rss" xmlUrl="https://research.google/blog/rss/" description="★★ 中 | Google 研究院官方博客，ML 与系统研究进展"/>
+      <outline text="AWS ML Blog" title="AWS ML Blog" type="rss" xmlUrl="https://aws.amazon.com/blogs/machine-learning/feed/" description="★★ 中 | AWS 机器学习工程实践与产品更新，偏落地部署"/>
+      <outline text="LangChain Blog" title="LangChain Blog" type="rss" xmlUrl="https://blog.langchain.com/rss.xml" description="★★ 中 | LangChain/LangGraph 框架官方博，Agent 开发生态风向"/>
+      <outline text="Hugging Face Blog" title="Hugging Face Blog" type="rss" xmlUrl="https://huggingface.co/blog/feed.xml" description="★★ 中 | 开源模型社区官方博，模型发布与工具教程，量大质稳"/>
+      <outline text="HuggingFace Papers" title="HuggingFace Papers" type="rss" xmlUrl="https://huggingface.co/papers/rss" description="★★ 中 | 社区每日投票选出的热门论文，找论文值得看"/>
+      <outline text="Apple ML Research" title="Apple ML Research" type="rss" xmlUrl="https://machinelearning.apple.com/rss.xml" description="★ 低 | Apple 官方 ML 论文页，更新少，端侧/隐私方向"/>
+      <outline text="Meta AI Blog" title="Meta AI Blog" type="rss" xmlUrl="https://ai.meta.com/blog/rss/" description="★★ 中 | Meta 官方博，Llama 系列开源模型主要发布渠道"/>
+      <outline text="NVIDIA AI Blog" title="NVIDIA AI Blog" type="rss" xmlUrl="https://developer.nvidia.com/blog/feed/" description="★★ 中 | NVIDIA 开发者博，GPU/推理基础设施/机器人生态"/>
     </outline>
 
     <outline text="AI 博主">
-      <outline text="Simon Willison" title="Simon Willison" type="rss" xmlUrl="https://simonwillison.net/atom/everything/"/>
-      <outline text="Lilian Weng" title="Lilian Weng" type="rss" xmlUrl="https://lilianweng.github.io/index.xml"/>
-      <outline text="Interconnects" title="Interconnects" type="rss" xmlUrl="https://www.interconnects.ai/feed"/>
-      <outline text="Ahead of AI" title="Ahead of AI" type="rss" xmlUrl="https://magazine.sebastianraschka.com/feed"/>
-      <outline text="Latent Space" title="Latent Space" type="rss" xmlUrl="https://www.latent.space/feed"/>
-      <outline text="Ben's Bites" title="Ben's Bites" type="rss" xmlUrl="https://www.benbites.com/feed"/>
-      <outline text="The Batch (Andrew Ng)" title="The Batch" type="rss" xmlUrl="https://www.deeplearning.ai/the-batch/rss"/>
-      <outline text="KDnuggets" title="KDnuggets" type="rss" xmlUrl="https://www.kdnuggets.com/feed"/>
-      <outline text="Import AI (Jack Clark)" title="Import AI" type="rss" xmlUrl="https://importai.substack.com/feed"/>
-      <outline text="Machine Learning Mastery" title="Machine Learning Mastery" type="rss" xmlUrl="https://machinelearningmastery.com/feed/"/>
+      <outline text="Simon Willison" title="Simon Willison" type="rss" xmlUrl="https://simonwillison.net/atom/everything/" description="★★★ 高 | LLM 实操点评质量最高的个人博客（Datasette 作者），新模型测评/工具新闻日更"/>
+      <outline text="Lilian Weng" title="Lilian Weng" type="rss" xmlUrl="https://lilianweng.github.io/index.xml" description="★★ 中 | 前 OpenAI 安全系统负责人博客，底层技术长文综述，更新低频但篇篇经典"/>
+      <outline text="Interconnects" title="Interconnects" type="rss" xmlUrl="https://www.interconnects.ai/feed" description="★★ 中 | Ai2 研究员 Nathan Lambert，RLHF/开源模型/Scaling Law 专家视角"/>
+      <outline text="Ahead of AI" title="Ahead of AI" type="rss" xmlUrl="https://magazine.sebastianraschka.com/feed" description="★★ 中 | Sebastian Raschka（《Build LLM from Scratch》作者），LLM 架构与训练深度解读"/>
+      <outline text="Latent Space" title="Latent Space" type="rss" xmlUrl="https://www.latent.space/feed" description="★★ 中 | AI 工程师访谈通讯/播客，行业趋势与一线实践"/>
+      <outline text="KDnuggets" title="KDnuggets" type="rss" xmlUrl="https://www.kdnuggets.com/feed" description="★ 低 | 数据科学老牌聚合站，教程居多，信息密度一般"/>
     </outline>
 
     <outline text="科技媒体 AI 频道">
-      <outline text="MIT Tech Review AI" title="MIT Tech Review AI" type="rss" xmlUrl="https://www.technologyreview.com/topic/artificial-intelligence/feed"/>
-      <outline text="The Verge AI" title="The Verge AI" type="rss" xmlUrl="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"/>
-      <outline text="Ars Technica AI" title="Ars Technica AI" type="rss" xmlUrl="https://arstechnica.com/ai/feed/"/>
-      <outline text="TechCrunch AI" title="TechCrunch AI" type="rss" xmlUrl="https://techcrunch.com/category/artificial-intelligence/feed/"/>
+      <outline text="MIT Tech Review AI" title="MIT Tech Review AI" type="rss" xmlUrl="https://www.technologyreview.com/topic/artificial-intelligence/feed" description="★★ 中 | MIT 科技评论 AI 频道，深度报道与趋势评论"/>
+      <outline text="The Verge AI" title="The Verge AI" type="rss" xmlUrl="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml" description="★ 低 | 消费向 AI 新闻，快但浅"/>
+      <outline text="Ars Technica AI" title="Ars Technica AI" type="rss" xmlUrl="https://arstechnica.com/ai/feed/" description="★★ 中 | 技术向科技媒体，报道有工程深度"/>
+      <outline text="TechCrunch AI" title="TechCrunch AI" type="rss" xmlUrl="https://techcrunch.com/category/artificial-intelligence/feed" description="★ 低 | AI 创业公司与融资动态，行业风向参考"/>
     </outline>
 
     <outline text="论文预印本 arXiv">
-      <outline text="arXiv cs.AI" title="arXiv cs.AI" type="rss" xmlUrl="https://export.arxiv.org/rss/cs.AI"/>
-      <outline text="arXiv cs.CL NLP" title="arXiv cs.CL" type="rss" xmlUrl="https://export.arxiv.org/rss/cs.CL"/>
-      <outline text="arXiv cs.LG ML" title="arXiv cs.LG" type="rss" xmlUrl="https://export.arxiv.org/rss/cs.LG"/>
-      <outline text="arXiv cs.CV CV" title="arXiv cs.CV" type="rss" xmlUrl="https://export.arxiv.org/rss/cs.CV"/>
+      <outline text="arXiv cs.AI" title="arXiv cs.AI" type="rss" xmlUrl="https://export.arxiv.org/rss/cs.AI" description="人工智能方向每日新论文公告，每天北京时间约 12 点更新，周末为空"/>
+      <outline text="arXiv cs.CL NLP" title="arXiv cs.CL" type="rss" xmlUrl="https://export.arxiv.org/rss/cs.CL" description="NLP/大模型论文主战场，LLM 论文多出自这里"/>
+      <outline text="arXiv cs.LG ML" title="arXiv cs.LG" type="rss" xmlUrl="https://export.arxiv.org/rss/cs.LG" description="机器学习理论方法，量最大的子域"/>
+      <outline text="arXiv cs.CV CV" title="arXiv cs.CV" type="rss" xmlUrl="https://export.arxiv.org/rss/cs.CV" description="计算机视觉论文，多模态/视频生成相关"/>
     </outline>
 
-    <outline text="社区 & 开发者资讯">
-      <outline text="Hacker News Best" title="Hacker News Best" type="rss" xmlUrl="https://hnrss.org/best"/>
-      <outline text="Hacker News Newest AI" title="Hacker News Newest AI" type="rss" xmlUrl="https://hnrss.org/newest?q=AI"/>
-    </outline>
-
-    <outline text="中文AI资讯">
-      <outline text="机器之心" title="机器之心" type="rss" xmlUrl="https://www.jiqizhixin.com/rss"/>
-      <outline text="新智元" title="新智元" type="rss" xmlUrl="https://www.aixiv.info/feed"/>
-      <outline text="量子位" title="量子位" type="rss" xmlUrl="https://www.qbitai.com/rss"/>
-      <outline text="智源研究院" title="智源研究院" type="rss" xmlUrl="https://hub.baai.ac.cn/feed"/>
-    </outline>
-
-    <outline text="RSSHub 补充源（第三方中转，稳定性一般）">
-      <outline text="Anthropic Blog" title="Anthropic Blog" type="rss" xmlUrl="https://rsshub.app/anthropic/blog"/>
-      <outline text="Mistral AI News" title="Mistral AI News" type="rss" xmlUrl="https://rsshub.app/mistralai/news"/>
-      <outline text="xAI Blog" title="xAI Blog" type="rss" xmlUrl="https://rsshub.app/xai/blog"/>
-      <outline text="Perplexity Blog" title="Perplexity Blog" type="rss" xmlUrl="https://rsshub.app/perplexity/blog"/>
+    <outline text="社区 &amp; 开发者资讯">
+      <outline text="Hacker News Best" title="Hacker News Best" type="rss" xmlUrl="https://hnrss.org/best" description="★★ 中 | HN 人工挑选的受欢迎帖子，技术社区热度过滤器"/>
+      <outline text="Hacker News Newest AI" title="Hacker News Newest AI" type="rss" xmlUrl="https://hnrss.org/newest?q=AI" description="★ 低 | 标题含 AI 的 HN 最新帖（第三方 hnrss.org 提供），量大噪音多"/>
     </outline>
   </body>
 </opml>
