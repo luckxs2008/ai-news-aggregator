@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-27T15:10:42.508Z",
+  "generated_at": "2026-12-27T20:16:57.267Z",
   "window_hours": 24,
-  "total_items": 486,
-  "total_items_ai_raw": 511,
-  "total_items_raw": 4337,
-  "total_items_all_mode": 4025,
+  "total_items": 476,
+  "total_items_ai_raw": 503,
+  "total_items_raw": 4147,
+  "total_items_all_mode": 3836,
   "topic_filter": "ai_tech_robotics",
-  "archive_total": 91762,
+  "archive_total": 92536,
   "site_count": 14,
-  "source_count": 111,
+  "source_count": 109,
   "site_stats": [
     {
       "site_id": "buzzing",
       "site_name": "Buzzing",
-      "count": 129,
-      "raw_count": 830
+      "count": 128,
+      "raw_count": 808
     },
     {
       "site_id": "techurls",
       "site_name": "TechURLs",
-      "count": 88,
-      "raw_count": 306
+      "count": 81,
+      "raw_count": 269
     },
     {
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
-      "count": 72,
-      "raw_count": 92
+      "count": 71,
+      "raw_count": 97
+    },
+    {
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "count": 62,
+      "raw_count": 75
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "count": 59,
-      "raw_count": 2798
-    },
-    {
-      "site_id": "zeli",
-      "site_name": "Zeli",
-      "count": 58,
-      "raw_count": 70
+      "raw_count": 2683
     },
     {
       "site_id": "wechat-rss",
@@ -49,8 +49,8 @@
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
-      "count": 30,
-      "raw_count": 126
+      "count": 25,
+      "raw_count": 101
     },
     {
       "site_id": "xinzhiyuan",
@@ -62,7 +62,7 @@
       "site_id": "youtube",
       "site_name": "YouTube",
       "count": 2,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "site_id": "iris",
@@ -97,6 +97,1062 @@
   ],
   "items": [
     {
+      "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Hacker News",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "f6cd384e56ec356c8c64232622ad1922e9d08fe3",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Hacker News",
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "d32ec5ce6536a359e085caa91b8ebdc29a1559ee",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Hacker News",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "41e414557fafacfd2f51dad9e595f1f55565bca2",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Hacker News",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "e3c524a75dc5e307f7518f8770b3adf9fbe6bfb7",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Hacker News",
+      "title": "Rust's LLM policy doesn't work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "a9e9f125fdb07c95b9d3df7391ecd4496bfafd28",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Hacker News",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "16c621f1e87883edac3327bdffee9923525f1b3d",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "TechCrunch",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "ac0f1c4023ed8e14ffc82f60ffe8950ca5791b5a",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Mashable",
+      "title": "New poll finds U.S., Europe are pessimistic about AI",
+      "url": "https://mashable.com/tech/new-poll-pessimistic-about-ai-in-us-and-europe",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "5bbba1b1819aa76e30291e6e605a259d44ee3243",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Engadget",
+      "title": "The important ChatGPT security settings you should be using",
+      "url": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "0eaaedb5423c7394039e3dfbc9e2ce49dee05efc",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "The Next Web",
+      "title": "Small firms make ads with AI, but 74% lose interest if it looks AI-made",
+      "url": "https://thenextweb.com/news/small-business-ai-ads-canva-survey-consumers",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "66d0c39f43f8b7a5f346b9459d0c0d71088684f6",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "The Next Web",
+      "title": "Veteran iOS developer says AI has ended software as we know it",
+      "url": "https://thenextweb.com/news/ios-developer-ai-end-of-software-troughton-smith",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "19ccacac7648b9750ae8a91eb2f58a2b512fa58d",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "The Next Web",
+      "title": "McKinsey’s CFO is calling the firm’s heaviest AI users, FT reports",
+      "url": "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "0b2fd6f7118e8eaf672b01359d17c1e319cd9bc1",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "The Next Web",
+      "title": "China cut or paused 12,200 degree programmes in 5 years, and added 10,200",
+      "url": "https://thenextweb.com/news/china-degree-programmes-cut-12200-universities-ai",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "a2c0b6cded56635677c8ab887e30e06510c9dc21",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Android Police",
+      "title": "Pairing Obsidian with Claude has done more to fix my notes than months of tinkering",
+      "url": "https://www.androidpolice.com/claude-obsidian-personal-knowledge-note-taking",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "506cd5a5ff80c69978f48c1eb66938f8cf7d8cbb",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Techmeme",
+      "title": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)",
+      "url": "https://www.techmeme.com/261227/p10",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "d5e9184a9a971e1ded0205147d23af14905eb2c9",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Techmeme",
+      "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
+      "url": "https://www.techmeme.com/261227/p9",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "fa4657c0524a60777a149b2a12f4740e5833cb8b",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "TechRadar",
+      "title": "Nvidia's 2026 went off the rails — and gamers will continue to pay in 2027",
+      "url": "https://www.techradar.com/computing/gpu/nvidias-rollercoaster-2026-almost-went-off-the-rails-and-i-think-pc-gamers-will-continue-to-pay-the-price-in-2027",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "fca9597591c15e115ca69595bd1e7800d020f1fb",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "TechRadar",
+      "title": "Forget the hype — these are 5 genuinely impressive things AI achieved in 2026",
+      "url": "https://www.techradar.com/ai-platforms-assistants/it-wasnt-all-ai-slop-and-chatbot-controversy-here-are-5-ways-ai-actually-made-a-difference-in-2026",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "4f8c59d480bb4d574aeeae4eae22a1ee5fd0687a",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Business Insider",
+      "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
+      "url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "5fe2c1ec8c1986fef76083018f4ef6d342e35b46",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Business Insider",
+      "title": "Billionaire investor Michael Moritz says AI startups should expect a funding squeeze next year",
+      "url": "https://www.businessinsider.com/michael-moritz-ai-startups-funding-freeze-2027-2026-12",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "dad880b73a992afc20e3a6c6c4edcce873afac0f",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Business Insider",
+      "title": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+      "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "99ff63ef13f37b2e5705fd8a4bcaf6091ca0560e",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "36氪 · 24小时热榜",
+      "title": "刚刚，AI解决马桶水溅屁股难题",
+      "url": "https://www.36kr.com/p/4130192922765063",
+      "published_at": "2026-12-27T20:16:57.267Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "ce3abf13ba7940e37be390680077ab97666e2479",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "少数派 · 热门文章",
+      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+      "url": "https://sspai.com/post/121024",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "06426754e36238d9a207da07ee46621926cae3e2",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "Readhub · AI",
+      "title": "Google 通过 Android CLI 和 Skills 更新增强 AI 辅助 Android 开发",
+      "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "6a5efa3fe6e072d0370730e4b73fc9243b9a098e",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "Readhub · AI",
+      "title": "国模配国芯，国产算力正在迎来「换道时刻」",
+      "url": "https://www.huxiu.com/article/4917464.html?f=rss",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "02628dbcefee0c21a0544e09d326abc5937b20af",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "Readhub · AI",
+      "title": "北京移动千卡级「京芯」智算中心投运，首月即满载",
+      "url": "https://wallstreetcn.com/livenews/3221344",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "5975d17c6729c9c5f9f08bea29fa5551155a9068",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "Readhub · AI",
+      "title": "AI 最该被记住的 可能是这些小事",
+      "url": "https://news.mydrivers.com/1/1176/1176381.htm",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "5b0141adfe0227565cd974e2efb83d9307cee241",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "Readhub · AI",
+      "title": "用 AI 对抗 AI：电子数据取证分析大赛聚焦 AI 鉴伪",
+      "url": "https://news.cctv.com/2026/12/28/ARTIpzwn5naDndp6kFlqsLo5261227.shtml",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "81ef24cbe88c6f9bc6660e720a4f5fb887ba49c9",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "开源中国 · 热门资讯",
+      "title": "Termexo v0.31.0-beta.2 发布，新增跨项目工作中心与 Issue 交付",
+      "url": "https://www.oschina.net/news/504567",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "3e42bd32ef34efb51361e22d685bb6bb7e93cf04",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "开源中国 · 热门资讯",
+      "title": "XXL-AI v2.1.1 发布｜AI应用开发平台",
+      "url": "https://www.oschina.net/news/504566",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "881bdd914b67b051168a89d809fef135ecd05083",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "juejin",
+      "title": "AI 写前端快是快，但总让人想摔鼠标：15 条交互工程规范直接喂给它",
+      "url": "https://juejin.cn/post/7723487755476549672",
+      "published_at": "2026-12-27T20:06:05.109Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "2283ed55cdfc66c07ca78ae875a361ed8e663426",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "juejin",
+      "title": "见词卸甲？5分钟教你明白什么是大模型“破甲”",
+      "url": "https://juejin.cn/post/7723151542144696355",
+      "published_at": "2026-12-27T20:06:05.109Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "bf519215392e5921e7aaa0ff28c98722530c85dd",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "juejin",
+      "title": "OpenAI 也给 Codex 划了禁区：原创 MIDI 一律不写，关掉新插件也没用——6 条证据 + 5 条自查",
+      "url": "https://juejin.cn/post/7723117772741738536",
+      "published_at": "2026-12-27T20:06:05.109Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "d8f32bce352e1704ea40a63a439b00718af3ba51",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "github.com",
+      "title": "Show HN: 在 AI 代理会话之间传递决策（Claude Code 和 Copilot）",
+      "url": "https://github.com/owulveryck/au-courant/blob/e6d118dffe1b3611128a0acd5e6966a5fa4c08f3/docs/assets/demo-claude-copilot.en.webp",
+      "published_at": "2026-12-27T19:59:38.047Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "6ac078e5fc40f6a9f38ce2ef6cdebdb81571962c",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "You Had No Taste Before AI",
+      "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai",
+      "published_at": "2026-12-27T19:57:12Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "bf8acdc777496094e0b339a51a72efb656687232",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "Show HN: Pass decisions between AI agent sessions (Claude Code and Copilot)",
+      "url": "https://github.com/owulveryck/au-courant/blob/e6d118dffe1b3611128a0acd5e6966a5fa4c08f3/docs/assets/demo-claude-copilot.en.webp",
+      "published_at": "2026-12-27T19:53:57Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "9228ec950ef7b1483f512af8ff044f7e9624570e",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "github.com",
+      "title": "Show HN: Hemoglobin——一款为人类和智能体打造的 Blood 浏览器",
+      "url": "https://github.com/G-man3207/Hemoglobin",
+      "published_at": "2026-12-27T19:43:39.305Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "5a15a4a0bfc6f30e5bfd1d3568be4e9ff92786eb",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "The anime girl blocking bots from websites",
+      "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+      "published_at": "2026-12-27T19:34:00Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "cf62c18a4dc251f3a95a34549b070c6654fcce64",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "bit.ly",
+      "title": "我的所有员工都会大声与 AI 对话。我们的电话亭总是满员——我们正想办法再增加一些。",
+      "url": "https://bit.ly/4AICko8",
+      "published_at": "2026-12-27T19:27:35.933Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "d780c39cd88ba7a0061600cf6fa06114c0b82953",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "finance.yahoo.com",
+      "title": "巴克莱预计 Anthropic 季度增长将放缓至约 14%：“我们认为第四季度是谷底。”是时候买入了吗？ - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-sees-anthropic-quarterly-growth-111204869.html",
+      "published_at": "2026-12-27T19:27:35.448Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "15b4edb4fa7bbe300b3b023d52d06876f6687289",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "hackernews",
+      "title": "Things AI won't do in 2027",
+      "url": "https://news.ycombinator.com/item?id=51077159",
+      "published_at": "2026-12-27T19:18:59Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "d78c39765891fc475e7bc16f54909bd11e3414df",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "bit.ly",
+      "title": "美国能在开放式 AI 模型方面击败中国吗？",
+      "url": "https://bit.ly/4alcuvE",
+      "published_at": "2026-12-27T19:11:29.152Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "dfe382284b0c191efd378e54d277b9b27d971f83",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "news.ycombinator.com",
+      "title": "Ask HN: 最近这个论坛上关于 AI 精神病的心理战是怎么回事？",
+      "url": "https://news.ycombinator.com/item?id=51076993",
+      "published_at": "2026-12-27T19:11:28.920Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "b91bae2eeb4e1d3ef42b1d05b441e6314bce5cb4",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
+      "url": "https://news.ycombinator.com/item?id=51076993",
+      "published_at": "2026-12-27T19:03:14Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "4862121f2c60856c3d7024d2c787d869b5322543",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "published_at": "2026-12-27T18:46:34Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "7a4fdd195c184e809c9ebc5c30a43a8106f10053",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "Drawing sheets for converting an old warehouse into a 5 MW AI data center",
+      "url": "https://www.kkdatasvc.com/lab/air-cooled-ai-data-center-design",
+      "published_at": "2026-12-27T18:46:04Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "821d8dfb7fa700432366e986124c14428d3637d8",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "www.axios.com",
+      "title": "独家：白宫警告，芯片法案将使中国对台湾的攻击“不可避免”",
+      "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+      "published_at": "2026-12-27T18:39:33.146Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "d1dbd830ba571f926fb87bc71b02dbe8b5679e9d",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "news.ycombinator.com",
+      "title": "Ask HN: 500 的计划（codex）和 200 的计划（Claude）都用光了",
+      "url": "https://news.ycombinator.com/item?id=51076754",
+      "published_at": "2026-12-27T18:39:33.047Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "e9bd103f531433e19e3e6f7283ac158072d6075e",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "chunkofcoal.com",
+      "title": "JSON Huang：一种在 GPU 上解析 JSON 的算法",
+      "url": "http://chunkofcoal.com/posts/gpu-json",
+      "published_at": "2026-12-27T18:39:32.922Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "315d8983c1617c75da8ecd2293012b257eb01fd9",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "www.axios.com",
+      "title": "独家：白宫警告，芯片法案使中国对台湾发动攻击“不可避免” - Axios",
+      "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+      "published_at": "2026-12-27T18:31:35Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "9a885b55e685e3b748f6feaa7729cceb8f58b52f",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "www.producthunt.com",
+      "title": "Hy4.1-flash - 腾讯高性价比的220B模型，支持100万上下文，具备视觉能力",
+      "url": "https://www.producthunt.com/r/GEVTL52NNR32FN",
+      "published_at": "2026-12-27T18:23:35.530Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "abeb2c53556d2e0b53ffcc963d3775183c5bc77e",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "spillpoint.io",
+      "title": "Show HN: Spillpoint——开源初创公司退出瀑布模型",
+      "url": "https://spillpoint.io/",
+      "published_at": "2026-12-27T18:23:35.395Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "4a00a3c624eb25a13e2e9262ec25834aa04d3b34",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "wrapped2026.artfish.ai",
+      "title": "Show HN: 2026 AI Wrapped——AI年度互动日历",
+      "url": "https://wrapped2026.artfish.ai/",
+      "published_at": "2026-12-27T18:23:35.145Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "dc41902fae722ed9787a07be2bc2b52cc1521d64",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "Show HN: 2026 AI Wrapped – An interactive calendar of the year in AI",
+      "url": "https://wrapped2026.artfish.ai/",
+      "published_at": "2026-12-27T18:12:43Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "106a21a83c9f7e657ca0cc232d12822ec6165303",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "www.economist.com",
+      "title": "美国能在开放式 AI 模型方面击败中国吗？",
+      "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+      "published_at": "2026-12-27T18:07:48.238Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "a0378cf05042d8faa10c8e18104d3e43e3eff3b4",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "finance.yahoo.com",
+      "title": "AMD首席执行官苏姿丰称，未来4至5年AI算力将“再提升100倍”。现在是买入AMD的时机吗？ - Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/another-100x-ai-compute-over-091025111.html",
+      "published_at": "2026-12-27T18:07:48.220Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "f3e1d0233e9e00ca9f6378f56f81ec2527ce39fc",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "shkspr.mobi",
+      "title": "“再见，世界”——一场编程葬礼",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding",
+      "published_at": "2026-12-27T18:07:46.953Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "5789a45feabb941c8066227be05f4e88f1e8702f",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "Doctors worried after AI found to abandon medical advice as patients push back",
+      "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+      "published_at": "2026-12-27T18:01:31Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "b688fed3480e549aefb971cbfcfb420ba124fb03",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "My ongoing experiment in accelerating research with AI",
+      "url": "https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating",
+      "published_at": "2026-12-27T17:58:04Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "7092a515f3e8d775419cfe24a98c93f3c636dcea",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "github.com",
+      "title": "Show HN: heyclicky 的开源替代品",
+      "url": "https://github.com/rebalhassan/hamnava",
+      "published_at": "2026-12-27T17:51:39.455Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "518e97b404918f155602d489eb412026dc9f93d8",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "twitter.com",
+      "title": "Show HN: 系统设计——我以艰难的方式学会了语音 AI",
+      "url": "https://twitter.com/mahimaica/status/2136670868042326197",
+      "published_at": "2026-12-27T17:51:38.742Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "6e51f9fc8b3731d1ac22c3743bdb30a9b1e32920",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "Catch common usability problems (with AI) before user testing",
+      "url": "https://www.userium.com/",
+      "published_at": "2026-12-27T17:46:06Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "4f2404075debf1bec2290b7f8bcf9f1f75c96d45",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "Radiance: Local AI inference engine for AMD GPUs",
+      "url": "https://git.stilldeadco.de/radiance/radiance-ro",
+      "published_at": "2026-12-27T17:44:52Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "a7c74851b44226e6a6b549d0257c07e150e82e14",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "Show HN: System Design – I Learnt the Voice AI the Hard Way",
+      "url": "https://twitter.com/mahimaica/status/2136670868042326197",
+      "published_at": "2026-12-27T17:36:11Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "eba22594113a4a6c4d4979ecb86bba2f196896d2",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "www.nbcnews.com",
+      "title": "借助 AI，人类或许很快就能与野生动物交谈。但我们真的应该这么做吗？ - NBC News",
+      "url": "https://www.nbcnews.com/science/science-news/humans-converse-wild-animals-ai-xprize-controversy-rcna615429",
+      "published_at": "2026-12-27T17:36:01.589Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "953f85a80988ede319a13131d063880d34e33d47",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "www.ft.com",
+      "title": "AI债务保险飙升至创纪录水平",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+      "published_at": "2026-12-27T17:36:01.539Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "1658df263957ffd2119f98282ebc13c65da3e27d",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "seekingalpha.com",
+      "title": "美光：到2030年，我的主要押注是实体AI（纳斯达克：MU） - Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980444-micron-my-main-bet-is-on-physical-ai-by-2030",
+      "published_at": "2026-12-27T17:36:01.532Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "939cff8be85af8ea5254a51f354e81630351d774",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "www.yahoo.com",
+      "title": "“人工智能教父”警告：如果不加以控制，人工智能可能让世界走向“极其黯淡的未来” - Yahoo",
+      "url": "https://www.yahoo.com/news/politics/articles/godfather-ai-warns-world-risks-101454730.html",
+      "published_at": "2026-12-27T17:36:01.496Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "084ffd2ba1e1fa45be3de4a4dd8c76a19919a7cc",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "news.ycombinator.com",
+      "title": "武器化 AI 使网络安全成为我 2027 年的首选投资方向——投资人 Rick Heitzmann",
+      "url": "https://news.ycombinator.com/item?id=51076089",
+      "published_at": "2026-12-27T17:36:01.163Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "765efb15cc646b16e7407b600749eca6365a5316",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "news.ycombinator.com",
+      "title": "Ask HN: 如何使用 BrowserGPU 创建网站",
+      "url": "https://news.ycombinator.com/item?id=51076080",
+      "published_at": "2026-12-27T17:36:01.160Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "b31c6a6de439108baebb4590a57add33f63086ef",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "deepmind.google",
+      "title": "Gemini 专用密码分析防护措施",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "published_at": "2026-12-27T17:36:01.156Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "c79cc5729cfee3876e5ff831f0a0811b0a8e33f7",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "www.economist.com",
+      "title": "美国能在开放式 AI 模型领域击败中国吗？ - The Economist",
+      "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+      "published_at": "2026-12-27T17:29:32Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "461ae1f7cf403e94cb76c6130570c744c95d094a",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "Large AI data centers reach 100 MW in a median of 2.5 years",
+      "url": "https://epoch.ai/data-insights/ai-data-center-build-times",
+      "published_at": "2026-12-27T17:29:31Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "b33a90da99c2c76a39d31fb4240da320ae3f766a",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
+      "url": "https://news.ycombinator.com/item?id=51076089",
+      "published_at": "2026-12-27T17:28:52Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "56b5ea143ab3b3063b54c7bba3d78b9f811a3fab",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "bit.ly",
+      "title": "“AI教父”称，人工智能行业可能在2027年迎来切尔诺贝利时刻",
+      "url": "https://bit.ly/4khKDkS",
+      "published_at": "2026-12-27T17:19:34.605Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "d147feac7883af85929e0bee8c6802cb39a596af",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "www.axios.com",
+      "title": "AI不再等待你的提示，预示着一个新时代的到来 - Axios",
+      "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+      "published_at": "2026-12-27T17:03:44.801Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "1ffc78d94f0658d29b8a93aaf13633ee8ddcea5e",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "chunkofcoal.com",
+      "title": "JSON Huang：一种在 GPU 上解析 JSON 的算法。映射、幺半群与前缀扫描",
+      "url": "https://chunkofcoal.com/posts/gpu-json",
+      "published_at": "2026-12-27T17:03:44.689Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "50e9d9e46975463babe2b94c0d57d7309bf27442",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "news.ycombinator.com",
+      "title": "他们有更多内部软件",
+      "url": "https://news.ycombinator.com/item?id=51075704",
+      "published_at": "2026-12-27T17:03:44.467Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "870b58d45014283c60edf24a1bf5391b37eb7d07",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "I put AI in a Soviet toy car",
+      "url": "https://www.youtube.com/watch?v=6ObvhGhQrnI",
+      "published_at": "2026-12-27T17:01:40Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "e4294005a8959862d0fb5a25653d8b5f77f8df9d",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "TechCrunch AI",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "published_at": "2026-12-27T17:00:00Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "751da5876e4d7d42199603288d1e809bd2187800",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "Windows 3.1 source code leaked",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked",
+      "published_at": "2026-12-27T16:58:30Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "4ecd57136305b95682fc78a2e5aaac1c0a514538",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+      "url": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+      "published_at": "2026-12-27T16:56:13Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "78a899e797c649dfc2b1cece64f033fc000b06c4",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "Quisling AI Devs",
+      "url": "https://kolektiva.social/@LeftistLawyer/117859236972552656",
+      "published_at": "2026-12-27T16:51:47Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "914a3ae0b4df96dde3c4388e9aaee388e3a25b10",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "hackernews",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "https://news.ycombinator.com/item?id=51075712",
+      "published_at": "2026-12-27T16:51:00Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "4c4ead37b2beaabf042ab9c1a1f1484ac10d9faa",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "tinyapps.org",
+      "title": "Tinyapps.org：Windows 和 Mac 的 1.44MB 软件目录",
+      "url": "https://tinyapps.org/",
+      "published_at": "2026-12-27T16:47:42.585Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "15d30ff92b85e4a58aecc2728a732149390fc525",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "AI agent swarm and a terminated 18-year family YouTube archive",
+      "url": "https://channel-recovery.apps.grok.bot/",
+      "published_at": "2026-12-27T16:40:43Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "eada519f9ef6b1106ebd078c66e666b6a87915d6",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "The human workforce behind AI",
+      "url": "https://www.youtube.com/watch?v=HYo5TSF_TR4",
+      "published_at": "2026-12-27T16:38:17Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "epoch.ai",
+      "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "published_at": "2026-12-27T16:32:12.588Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "www.intel.com",
+      "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "published_at": "2026-12-27T16:32:12.463Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "cc8ceb9b68424d66c097337f0ad1a154e707c117",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "published_at": "2026-12-27T16:16:26Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "47bfaf475fe545913584df4817ac57288d1f6116",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "dev.to",
+      "title": "我的理赔代理本会为本应拒赔的索赔支付300万斯里兰卡卢比",
+      "url": "https://dev.to/mohamednizzad/my-claims-agent-would-have-paid-lkr-3-million-on-claims-it-should-have-refused-5ak6",
+      "published_at": "2026-12-27T16:15:42.985Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "bc8ca64b7e93b2ad74701b4794ef3cb5f295214b",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "abcnews.com",
+      "title": "“AI教父”警告称，如果AI得不到充分管控，世界将面临“非常黯淡的未来” - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+      "published_at": "2026-12-27T15:59:38.963Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "ac633ebcbeefdb7dd57e169040ec97b604189688",
+      "site_id": "opmlrss",
+      "site_name": "OPML RSS",
+      "source": "Hacker News Newest AI",
+      "title": "Year in review 2026 – AI Pilled",
+      "url": "https://andrewpwheeler.com/2026/12/22/year-in-review-2026-ai-pilled",
+      "published_at": "2026-12-27T15:58:25Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "5c0fee2b9ed249a30274dd09aad2fa117dad61c8",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "bit.ly",
+      "title": "Anthropic 首席执行官 Dario Amodei 如何利用 Claude 做出公司决策",
+      "url": "https://bit.ly/4BctxMu",
+      "published_at": "2026-12-27T15:43:36.784Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "17003246fb38ce23952cc18c73f467735ee0169a",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "finance.yahoo.com",
+      "title": "2026年的Nvidia：AI芯片突破、竞争加剧，以及2027年的前景 - Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-2026-ai-chip-breakthroughs-070017535.html",
+      "published_at": "2026-12-27T15:11:45.805Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "994319b02e7ffced4a49d4732797ab76cebf576d",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "news.ycombinator.com",
+      "title": "Ask HN: 用科幻作品训练 LLM，会让它们像敌对机器人一样行动吗？",
+      "url": "https://news.ycombinator.com/item?id=51074486",
+      "published_at": "2026-12-27T15:11:44.882Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
       "id": "1a59f08eb598fbb0621831b1e65a1235adc6d272",
       "site_id": "newsnow",
       "site_name": "NewsNow",
@@ -105,7 +1161,7 @@
       "url": "https://juejin.cn/post/7723143070866243611",
       "published_at": "2026-12-27T15:10:44.290Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "e0b6235724c00e95e78e9d2f4d7a12514e068e0f",
@@ -116,7 +1172,7 @@
       "url": "https://juejin.cn/post/7722831957391179817",
       "published_at": "2026-12-27T15:10:44.290Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "dc440b642a88b4482e41de118ae18e540cbca849",
@@ -127,7 +1183,7 @@
       "url": "https://juejin.cn/post/7723033911994892351",
       "published_at": "2026-12-27T15:10:44.290Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "6e9f3cdc018129e0fd86cfe947d82c5d561ad9c8",
@@ -138,7 +1194,7 @@
       "url": "https://juejin.cn/post/7722741374047567887",
       "published_at": "2026-12-27T15:10:44.290Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "14593d4c529904ccb83ef9100e3102c7e5bbb16b",
@@ -149,7 +1205,7 @@
       "url": "https://juejin.cn/post/7723052722010964008",
       "published_at": "2026-12-27T15:10:44.290Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "f2fbc662f03ea61ec4c38011379e170cefa2df02",
@@ -193,7 +1249,7 @@
       "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "f22e687a525be4022be61d9aeac075b4858f8489",
@@ -204,7 +1260,7 @@
       "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "6d704d218a891cc6ecd644429e7891c9fbbd73e2",
@@ -215,7 +1271,7 @@
       "url": "https://science.slashdot.org/story/26/12/27/0529242/will-all-new-planets-be-discovered-with-ai",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "2e095ce09a0178a54b38eb9f46c2d0165d0a5d55",
@@ -226,7 +1282,7 @@
       "url": "https://mashable.com/tech/dec-27-askanymodel-ai-pro-plan-lifetime-subscription",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "630d4c0effa9d333b6e3cc4d343728ae3f06977d",
@@ -237,7 +1293,7 @@
       "url": "https://mashable.com/tech/dec-27-scramble-cloud-cloud-storage-lifetime-subscription-20tb",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "a04a81225ee3fc829de4c3b880dfec4f4b24d3b8",
@@ -248,7 +1304,7 @@
       "url": "https://mashable.com/tech/dec-27-chatplayground-ai-unlimited-plan-lifetime-subscriptions",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "bed9c9d684f4319cc46be8ce9f4043482b94a916",
@@ -270,7 +1326,7 @@
       "url": "https://thenextweb.com/news/emma-ai-avatar-actress-courtney-goffney-licence",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "c424fc27cacc93fb026ec642c7dae01854f865a8",
@@ -281,7 +1337,7 @@
       "url": "https://thenextweb.com/news/china-humanoid-robot-bubble-30-companies-failed",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "608bf8dae65c6b66520b41c2e009bd569f2dc06e",
@@ -292,7 +1348,7 @@
       "url": "https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "9f10804358b43f36bb0b795c4fa1854c3c9e432f",
@@ -303,7 +1359,7 @@
       "url": "https://www.androidpolice.com/i-asked-chatgpt-gemini-and-claude-what-they-know-about-me-one-answer-made-me-change-my-settings",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "93ecbe495b8f4e70b25ea80fe399550180a22cb5",
@@ -314,7 +1370,7 @@
       "url": "https://www.androidpolice.com/one-prompt-gemini-plan-my-week-never-doing-it-manually-again",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "7c25d82616aee004c19753f4d464f378ea477be2",
@@ -325,7 +1381,7 @@
       "url": "https://www.androidpolice.com/samsung-frame-ai-tracking-tradeoff",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "7692a9b8c6ceaf1a8cc219d454cfa6b5de92b9bc",
@@ -336,7 +1392,7 @@
       "url": "https://www.androidpolice.com/claude-built-android-launcher-sorts-apps-better-than-android",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "2303f061b089c565ba1e6ccab2ab5b3a48560029",
@@ -347,7 +1403,7 @@
       "url": "https://www.techmeme.com/261227/p8",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "1cc89d394e7c82c34ac29da6450ce0fb569a5a91",
@@ -358,7 +1414,7 @@
       "url": "https://www.techmeme.com/261227/p7",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "f19bbd883babf3e1e74f0a959f02e74efc3ec90d",
@@ -369,7 +1425,7 @@
       "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/ive-been-using-chatgpt-dots-for-weeks-here-are-9-useful-things-they-could-do-for-you-in-2027",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "2cbefb715dae9d2a74d9f68d9c811d7aa1894419",
@@ -402,7 +1458,7 @@
       "url": "https://www.businessinsider.com/anthropic-ceo-dario-amodei-uses-claude-to-make-company-decisions-2026-12",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "4b22754194f6f9f03a8eb7befbdc2ab7df73c9c8",
@@ -413,7 +1469,7 @@
       "url": "https://www.businessinsider.com/ai-tech-stocks-to-buy-in-2027-rbrk-amzn-2026-12",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "4d7d4083d42ac81e5860f77edd9b177e6e6d6138",
@@ -446,7 +1502,7 @@
       "url": "https://www.36kr.com/p/4130001807860489",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "6ae0daaabf62c573f7b2c7bd57a85f78828f42e5",
@@ -468,7 +1524,7 @@
       "url": "https://juejin.cn/post/7722767952168484900",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "a141186bcd5f1063b0ac58336ce65d3bc9d5daf5",
@@ -479,7 +1535,7 @@
       "url": "https://juejin.cn/post/7721973309405085747",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "9ec856132b83497166db5a26a5200d9ee2334445",
@@ -490,7 +1546,7 @@
       "url": "https://juejin.cn/post/7722687608858116134",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "5ab3a3945311afa46b3b470d4abd1e37039acbb7",
@@ -501,7 +1557,7 @@
       "url": "https://www.mittrchina.com/news/detail/17449",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "c8ed4b9232cfad758287ddac28cd1a872d8cd39e",
@@ -512,7 +1568,7 @@
       "url": "https://www.mittrchina.com/news/detail/17448",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "2f719c28a593c9a253bf5558a17894dd00d86261",
@@ -523,7 +1579,7 @@
       "url": "https://news.mydrivers.com/1/1176/1176374.htm",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "61249efe653f008a02cf5277adc0dc9a94fae1c2",
@@ -534,7 +1590,7 @@
       "url": "https://news.10jqka.com.cn/20261227/c683308079.shtml",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "d3c28f02343529af9956593e3cdfcd6c100846bc",
@@ -545,7 +1601,7 @@
       "url": "https://www.ithome.com/1/048/223.htm",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "96942e4a02618fbb31623be7f7e30ff37dbce17c",
@@ -611,7 +1667,7 @@
       "url": "https://github.com/Panniantong/Agent-Reach",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "6b34527fc069cf292fd487f9697ed657b174209b",
@@ -622,7 +1678,7 @@
       "url": "https://github.com/openai/whisper",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "6baebefd84aa4109d1069e752e4fa30dd1fe8e14",
@@ -633,7 +1689,40 @@
       "url": "https://github.com/lusor-ai/lusor",
       "published_at": null,
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "4cb58cef28da85cae24a2577f83aa941ec98b745",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "published_at": "2026-12-27T15:05:27Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "1b17de65872e6fca0c7d75a3434baaefb80411b0",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future",
+      "published_at": "2026-12-27T15:02:38Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "hackernews",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://news.ycombinator.com/item?id=51074534",
+      "published_at": "2026-12-27T15:01:07Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "06f3a900917bf476bc0e372c0d0f02ea341ccf7b",
@@ -655,7 +1744,7 @@
       "url": "https://on.wsj.com/4kBi9Uh",
       "published_at": "2026-12-27T14:55:38.529Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "505e5ca4a561d9590e45c4352b33583f89cefd04",
@@ -680,17 +1769,6 @@
       "last_seen_at": "2026-12-27T15:10:42.508Z"
     },
     {
-      "id": "8907213ad31bd70ccf45144e4360b250faa13d28",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Google DeepMind Blog",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "published_at": "2026-12-27T14:50:31Z",
-      "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
       "id": "2bf22e072c50748c497c8ec7d7b1977eaa8a4a51",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
@@ -711,6 +1789,17 @@
       "published_at": "2026-12-27T14:39:33.689Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
       "last_seen_at": "2026-12-27T15:10:42.508Z"
+    },
+    {
+      "id": "4c89fbce0c7eb4401f65a49e47a6e5a8b3cfcade",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "Pentagon's Pizza index is down",
+      "url": "https://www.pizzint.watch/",
+      "published_at": "2026-12-27T14:34:55Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "152901ef219a8b8c7bced6616236e28c6a141b06",
@@ -743,7 +1832,7 @@
       "url": "https://news.ycombinator.com/item?id=51073956",
       "published_at": "2026-12-27T14:23:43.859Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "2d79d2617327b1356e2ad91d0b414258da4d229c",
@@ -754,7 +1843,7 @@
       "url": "https://news.ycombinator.com/item?id=51073954",
       "published_at": "2026-12-27T14:23:43.855Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "881720be93338d34809a1e38a5f89db028ed881e",
@@ -776,7 +1865,7 @@
       "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
       "published_at": "2026-12-27T14:07:54.185Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "1ec95205a75091df5ca876611eb421d443eae931",
@@ -809,7 +1898,7 @@
       "url": "https://www.youtube.com/watch?v=2hVMu9GBxDA",
       "published_at": "2026-12-27T14:00:29Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "dad3d913d7571e9f29cd216376daedae94cd214f",
@@ -831,7 +1920,7 @@
       "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding",
       "published_at": "2026-12-27T13:51:37.708Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "b1a1052c2a666be6437636f34c6cf70edc54240c",
@@ -886,7 +1975,7 @@
       "url": "https://tinyapps.org/",
       "published_at": "2026-12-27T13:45:12Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "d9fba821b152ed0f73a6f65693e7723ddf2afa24",
@@ -897,7 +1986,7 @@
       "url": "https://nvidia.github.io/OpenShell-Research/dev-notes/posts/2026-12-18-confinement-problem-part-1",
       "published_at": "2026-12-27T13:36:54.161Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "633bac631a680133095b345423596c6254f1283c",
@@ -908,7 +1997,7 @@
       "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
       "published_at": "2026-12-27T13:36:54.133Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "291b6e50256d2fd91401bd0c3b9032c8b36f348d",
@@ -933,15 +2022,15 @@
       "last_seen_at": "2026-12-27T15:10:42.508Z"
     },
     {
-      "id": "c7369471f80beaabfb02bc28e6af23eb10d94d74",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
+      "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "hackernews",
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "url": "https://news.ycombinator.com/item?id=51073598",
       "published_at": "2026-12-27T13:29:24Z",
-      "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "76dfad6af8b58b215ce6d1216a6b52430410ac55",
@@ -963,7 +2052,7 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/120-5-billion-deal-linking-064002721.html",
       "published_at": "2026-12-27T13:03:50.046Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "69942e42c70d55335c457e626f1bb02e3de09922",
@@ -974,7 +2063,7 @@
       "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings",
       "published_at": "2026-12-27T13:03:50.038Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "f8eeeb7b1384a6dd87ccae235422f15f489f4e1d",
@@ -1007,7 +2096,7 @@
       "url": "https://www.youtube.com/shorts/EnVM0kVMoHg",
       "published_at": "2026-12-27T13:00:06Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "32dfd427817040711c1d61c5571b4fedc6c1cf60",
@@ -1040,7 +2129,7 @@
       "url": "https://news.ycombinator.com/item?id=51073202",
       "published_at": "2026-12-27T12:47:30.332Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "f047ed9047745134862617cd9ee4caf22ed9beef",
@@ -1062,7 +2151,7 @@
       "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers",
       "published_at": "2026-12-27T12:42:29Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "bfe12488d41dee0d4acfe247a3e4a56957d601a3",
@@ -1095,7 +2184,7 @@
       "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding",
       "published_at": "2026-12-27T12:36:53Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "e111d3f0945dcbe9463ec414a07fb81c12c123e9",
@@ -1106,7 +2195,7 @@
       "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
       "published_at": "2026-12-27T12:31:42.637Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "2337fae74d511f035df7bfc6898e9744e2d7654c",
@@ -1117,7 +2206,7 @@
       "url": "https://github.com/lusor-ai/lusor",
       "published_at": "2026-12-27T12:25:37Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "0527ae81a06b06897885b5bc5ecfd08d5bc89cf1",
@@ -1142,6 +2231,17 @@
       "last_seen_at": "2026-12-27T15:10:42.508Z"
     },
     {
+      "id": "c2c1ca0b29c27a6b74c4afdd982ae9468fc7c34a",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "OpenAI announces proof of full BSD conjecture",
+      "url": "https://twitter.com/danintheory/status/2137083755848438014",
+      "published_at": "2026-12-27T12:07:35Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
       "id": "9a9bc495192752978da1083acb94c879ea2542bc",
       "site_id": "buzzing",
       "site_name": "Buzzing",
@@ -1150,7 +2250,7 @@
       "url": "https://news.ycombinator.com/item?id=51072916",
       "published_at": "2026-12-27T11:59:27.947Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "80c3ee6a966a6260a1794733271f92f6bffbf759",
@@ -1161,7 +2261,7 @@
       "url": "https://www.nippon.com/en/articles/-/58275",
       "published_at": "2026-12-27T11:27:44.809Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "d1d1eef7a9d7e3e1aaaca8ccaa13df90b967450d",
@@ -1172,7 +2272,7 @@
       "url": "https://dither-lang.netlify.app/",
       "published_at": "2026-12-27T11:27:44.489Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "2cd10c7bfacc36b07aa2d58f916e7f617272ae36",
@@ -1194,7 +2294,7 @@
       "url": "https://news.ycombinator.com/item?id=51072622",
       "published_at": "2026-12-27T11:11:40.345Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "c2e6297ed8713f52032ea50a48b08b6156388e59",
@@ -1206,6 +2306,17 @@
       "published_at": "2026-12-27T11:10:56Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
       "last_seen_at": "2026-12-27T15:10:42.508Z"
+    },
+    {
+      "id": "dc90b40a61d11986e51260c8075f7b3e42529766",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "published_at": "2026-12-27T11:10:56Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "8e4095f4b97ac72d1514121b1b4bebe7a98e548d",
@@ -1227,7 +2338,7 @@
       "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings",
       "published_at": "2026-12-27T11:09:55Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "2fbbcbc4acae601c196e9ec676737c7d3c41de4c",
@@ -1238,7 +2349,7 @@
       "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-lost-80-210749479.html",
       "published_at": "2026-12-27T10:55:39.086Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "b237dc607bbaea04ac96319da2706d7517718ce2",
@@ -1250,6 +2361,17 @@
       "published_at": "2026-12-27T10:48:46Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
       "last_seen_at": "2026-12-27T15:10:42.508Z"
+    },
+    {
+      "id": "11ee71ee11cbd3eacbcc1aa344d88095b396bb3e",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "He was one of the world’s most wanted men, so he bought a west African country",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "published_at": "2026-12-27T10:48:46Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "9922ab965f83d7f6e8fc0515b08be6793e01d9da",
@@ -1271,7 +2393,7 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-ai-models-223005415.html",
       "published_at": "2026-12-27T10:39:44.419Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "ab147b4ac7bd1040536c5422ed384810b5392466",
@@ -1282,7 +2404,7 @@
       "url": "https://www.huffpost.com/entry/china-payment-firms-hit-ai-powered-attacks-report_n_6b30e4ffe4b08783e27786b9",
       "published_at": "2026-12-27T10:24:34Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "8668f1a76e2a743d613db36d2c7d313576952d0d",
@@ -1304,7 +2426,7 @@
       "url": "https://www.producthunt.com/r/BW6VSP3I3T7YZP",
       "published_at": "2026-12-27T10:23:57.483Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "2fe3baf75fb3fb10acdf30e3e9f87d8ec1e4551f",
@@ -1315,7 +2437,7 @@
       "url": "https://news.ycombinator.com/item?id=51072317",
       "published_at": "2026-12-27T10:23:57.472Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "9bbc8653c69fa1ea8c981f66dc6fccbcd1c542b4",
@@ -1326,7 +2448,7 @@
       "url": "https://asahilinux.org/2026/12/progress-report-7-4",
       "published_at": "2026-12-27T10:13:54Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "aca844f6ac008b9cdfcfd3344d0a410888c392d0",
@@ -1384,6 +2506,17 @@
       "last_seen_at": "2026-12-27T15:10:42.508Z"
     },
     {
+      "id": "517a9891ec0e893f23a50e8c40714e6ca07eabd8",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "Show HN: OpenSurgery – practice surgery in your browser",
+      "url": "https://www.opensurgery.com/",
+      "published_at": "2026-12-27T09:53:54Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
       "id": "a41ea41fc877b7e78058d86c376aa9af5b51d741",
       "site_id": "buzzing",
       "site_name": "Buzzing",
@@ -1403,7 +2536,7 @@
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-27/how-ai-companions-are-reshaping-love-aging-and-grief",
       "published_at": "2026-12-27T09:19:31.720Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "a549896d460b4ee58b4dd36d0f2216454628aaed",
@@ -1414,7 +2547,7 @@
       "url": "https://news.ycombinator.com/item?id=51072023",
       "published_at": "2026-12-27T09:16:39Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
@@ -1425,7 +2558,7 @@
       "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
       "published_at": "2026-12-27T09:10:31Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "9502b85d8c54a0920347253590b68cb7ac83a9a4",
@@ -1447,7 +2580,7 @@
       "url": "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2",
       "published_at": "2026-12-27T09:03:37.756Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "adb884d37dbac210d384154fb6d84e4ab4c8595d",
@@ -1458,7 +2591,7 @@
       "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
       "published_at": "2026-12-27T08:31:45.646Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "b9d9818f961bdb60e847cb7d948a5996746884e3",
@@ -1480,7 +2613,7 @@
       "url": "https://www.producthunt.com/r/ULWF742KGR2ZKW",
       "published_at": "2026-12-27T08:15:45.003Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "fb032d6857383342d58816b4314a189f8006d1ec",
@@ -1491,7 +2624,7 @@
       "url": "https://www.producthunt.com/r/4NMVQ2U4V7GP7U",
       "published_at": "2026-12-27T08:15:45Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "45ebbeca4986780599002b97a78165c8f6ec5585",
@@ -1502,7 +2635,7 @@
       "url": "https://www.producthunt.com/r/E2MMOLJUCPXTYL",
       "published_at": "2026-12-27T08:15:44.996Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "439c127e0ada3a5b51ab1830893876dd901bfc3b",
@@ -1513,7 +2646,7 @@
       "url": "https://www.producthunt.com/r/HAQGEQ6TNGWEKR",
       "published_at": "2026-12-27T08:15:44.992Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "709b4edbef92e07e280dc4e9f28004bc83f094e5",
@@ -1524,7 +2657,7 @@
       "url": "https://aiera.com.cn/asi-post.html?id=129739",
       "published_at": "2026-12-27T08:04:37Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "45fcc45abe2d5daaa70e5502a8a2e78bafd12b65",
@@ -1535,7 +2668,7 @@
       "url": "https://aiera.com.cn/asi-post.html?id=129718",
       "published_at": "2026-12-27T08:04:17Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "805ddbb24e32cdf011ef5008471ce9866555f8b1",
@@ -1546,7 +2679,7 @@
       "url": "https://aiera.com.cn/asi-post.html?id=129699",
       "published_at": "2026-12-27T08:03:50Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "a9be3d6283fda5d01362c82222930d6b4f7ceb6f",
@@ -1557,7 +2690,7 @@
       "url": "https://aiera.com.cn/asi-post.html?id=129680",
       "published_at": "2026-12-27T08:03:17Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "703f5845c43058a90090282eff8ff8658fa41574",
@@ -1568,7 +2701,7 @@
       "url": "https://aiera.com.cn/asi-post.html?id=129665",
       "published_at": "2026-12-27T08:02:57Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "96aa50fe683033610a26ea9adb1b79c57ef7124a",
@@ -1579,7 +2712,7 @@
       "url": "https://aiera.com.cn/asi-post.html?id=129648",
       "published_at": "2026-12-27T08:02:39Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "9529dcbb1f3445bf8fea92c0647592444166a08a",
@@ -1590,7 +2723,7 @@
       "url": "https://aiera.com.cn/asi-post.html?id=129637",
       "published_at": "2026-12-27T08:02:11Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "f8aab7f63ccb64292e65f3ea3e8a84118dbd04fc",
@@ -1601,7 +2734,183 @@
       "url": "https://aiera.com.cn/asi-post.html?id=129583",
       "published_at": "2026-12-27T08:00:23Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "7a3f65f9b046f18554126fd5b7e9e0f451b0cb0f",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Techmeme",
+      "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)",
+      "url": "https://www.techmeme.com/261227/p6",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "cda9740ae90b735d15817a3a20c947ae93f90140",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Techmeme",
+      "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
+      "url": "https://www.techmeme.com/261227/p5",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "5018088c866632e7656f4bb4dc43374f263b5a9b",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Techmeme",
+      "title": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (Harry Dempsey/Financial Times)",
+      "url": "https://www.techmeme.com/261227/p2",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "ae7a3160e31f10f9e94c3562de425fcc2a776508",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Techmeme",
+      "title": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
+      "url": "https://www.techmeme.com/261226/p10",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "f57c1335b93ce8b9f6adb530156ed2796bfce60a",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "36氪 · 24小时热榜",
+      "title": "中国AI背后的金主们",
+      "url": "https://www.36kr.com/p/4128986472784384",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "7fc860d03bb1ce41a00269e3794d107818d1b035",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "36氪 · 24小时热榜",
+      "title": "曾签下王石的“户外鼻祖”，卖冲锋衣亏了1400万，卖芯片反赚8000万",
+      "url": "https://www.36kr.com/p/4129067309229574",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "94c3fb25289ac7eb5b950c176203d9f9a9c312a1",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "36氪 · 24小时热榜",
+      "title": "MIT校长论文被疑造假，AI要查遍全球癌症论文？",
+      "url": "https://www.36kr.com/p/4129948290066185",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "009900a102a804bf640616965b99dc663b8dfaf8",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "36氪 · 24小时热榜",
+      "title": "AI觉醒后的第一件事，居然是结婚生女？",
+      "url": "https://www.36kr.com/p/4129157165934087",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "dc006b545845500351a39ff478086db8ed852dec",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "掘金 · 人工智能本周最热",
+      "title": "Claude 又开始拒答了？Opus 5.6 有 4 类请求会被转给旧模型，我整理成了能自测的一张表",
+      "url": "https://juejin.cn/post/7721664752874979362",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "7b8411c6f2395b98f8cba7b5698e838d6d71ff55",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "量子位 · 每日最新",
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "33186a0919fb03f5949044fc6c95d673e2e175bf",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "量子位 · 每日最新",
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "url": "https://www.qbitai.com/2026/12/519770.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "637ff4767d12d49e4240da384c2c64f21c3a841d",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "量子位 · 每日最新",
+      "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+      "url": "https://www.qbitai.com/2026/12/519757.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "5018e76c0a812cbd43523b1c7ea70b741e569a35",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "量子位 · 每日最新",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "url": "https://www.qbitai.com/2026/12/519715.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "a072acae45a2d025ac766ecc17a011fcc427803e",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "量子位 · 每日最新",
+      "title": "OpenAI要办学校了，年薪270万招六边形校长",
+      "url": "https://www.qbitai.com/2026/12/519708.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "0a124ab20184f8af60fd93fc562fd2e74b4c705f",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "量子位 · 每日最新",
+      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+      "url": "https://www.qbitai.com/2026/12/519693.html",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "32c3f45e998f6bf688f2dca5c1777b4fab4bdc61",
+      "site_id": "tophub",
+      "site_name": "TopHub",
+      "source": "开源中国 · 热门资讯",
+      "title": "Claude Code 负责人：我们正在步入“软件奇点”时代",
+      "url": "https://www.oschina.net/news/504519/boris-cherny-software-singularity",
+      "published_at": null,
+      "first_seen_at": "2026-12-27T07:59:36.957Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "034e92f8f772451b80eb3cb9ec4e811770f56d2f",
@@ -1648,50 +2957,6 @@
       "last_seen_at": "2026-12-27T07:59:36.957Z"
     },
     {
-      "id": "7a3f65f9b046f18554126fd5b7e9e0f451b0cb0f",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Techmeme",
-      "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)",
-      "url": "https://www.techmeme.com/261227/p6",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "cda9740ae90b735d15817a3a20c947ae93f90140",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Techmeme",
-      "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
-      "url": "https://www.techmeme.com/261227/p5",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "5018088c866632e7656f4bb4dc43374f263b5a9b",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Techmeme",
-      "title": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (Harry Dempsey/Financial Times)",
-      "url": "https://www.techmeme.com/261227/p2",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "ae7a3160e31f10f9e94c3562de425fcc2a776508",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Techmeme",
-      "title": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
-      "url": "https://www.techmeme.com/261226/p10",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
       "id": "bc6ad0a9fd1444dc86add7205c21f3f3a72921ce",
       "site_id": "tophub",
       "site_name": "TopHub",
@@ -1701,127 +2966,6 @@
       "published_at": null,
       "first_seen_at": "2026-12-27T07:59:36.957Z",
       "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "f57c1335b93ce8b9f6adb530156ed2796bfce60a",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "36氪 · 24小时热榜",
-      "title": "中国AI背后的金主们",
-      "url": "https://www.36kr.com/p/4128986472784384",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "7fc860d03bb1ce41a00269e3794d107818d1b035",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "36氪 · 24小时热榜",
-      "title": "曾签下王石的“户外鼻祖”，卖冲锋衣亏了1400万，卖芯片反赚8000万",
-      "url": "https://www.36kr.com/p/4129067309229574",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "94c3fb25289ac7eb5b950c176203d9f9a9c312a1",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "36氪 · 24小时热榜",
-      "title": "MIT校长论文被疑造假，AI要查遍全球癌症论文？",
-      "url": "https://www.36kr.com/p/4129948290066185",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "009900a102a804bf640616965b99dc663b8dfaf8",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "36氪 · 24小时热榜",
-      "title": "AI觉醒后的第一件事，居然是结婚生女？",
-      "url": "https://www.36kr.com/p/4129157165934087",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "dc006b545845500351a39ff478086db8ed852dec",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "掘金 · 人工智能本周最热",
-      "title": "Claude 又开始拒答了？Opus 5.6 有 4 类请求会被转给旧模型，我整理成了能自测的一张表",
-      "url": "https://juejin.cn/post/7721664752874979362",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "7b8411c6f2395b98f8cba7b5698e838d6d71ff55",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "量子位 · 每日最新",
-      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-      "url": "https://www.qbitai.com/2026/12/519778.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "33186a0919fb03f5949044fc6c95d673e2e175bf",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "量子位 · 每日最新",
-      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-      "url": "https://www.qbitai.com/2026/12/519770.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "637ff4767d12d49e4240da384c2c64f21c3a841d",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "量子位 · 每日最新",
-      "title": "原来OpenAI找到了数学猜想的万能钥匙！",
-      "url": "https://www.qbitai.com/2026/12/519757.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "5018e76c0a812cbd43523b1c7ea70b741e569a35",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "量子位 · 每日最新",
-      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-      "url": "https://www.qbitai.com/2026/12/519715.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "a072acae45a2d025ac766ecc17a011fcc427803e",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "量子位 · 每日最新",
-      "title": "OpenAI要办学校了，年薪270万招六边形校长",
-      "url": "https://www.qbitai.com/2026/12/519708.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "0a124ab20184f8af60fd93fc562fd2e74b4c705f",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "量子位 · 每日最新",
-      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
-      "url": "https://www.qbitai.com/2026/12/519693.html",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
     },
     {
       "id": "7073496f2963039165342ec647cdbbce1f9ce0a3",
@@ -1934,17 +3078,6 @@
       "last_seen_at": "2026-12-27T07:59:36.957Z"
     },
     {
-      "id": "32c3f45e998f6bf688f2dca5c1777b4fab4bdc61",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "开源中国 · 热门资讯",
-      "title": "Claude Code 负责人：我们正在步入“软件奇点”时代",
-      "url": "https://www.oschina.net/news/504519/boris-cherny-software-singularity",
-      "published_at": null,
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
       "id": "b1d3f3121d30e3c9c70d930e35cf3475e775d110",
       "site_id": "zeli",
       "site_name": "Zeli",
@@ -1953,7 +3086,7 @@
       "url": "https://osmates.com/",
       "published_at": "2026-12-27T07:54:18Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "2dcfde3658a72af62615fcf0578f63a52e966ccc",
@@ -1964,7 +3097,7 @@
       "url": "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware",
       "published_at": "2026-12-27T07:51:08Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "8721831b9711089835ea61c9be8a078f18f4131f",
@@ -1997,7 +3130,7 @@
       "url": "https://osaidefense.org/",
       "published_at": "2026-12-27T07:43:21.776Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "3d36d12ff8b5c00561f838ee2366dd6a57a4b220",
@@ -2019,7 +3152,7 @@
       "url": "https://juejin.cn/post/7722848380545531923",
       "published_at": "2026-12-27T07:32:07.332Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "8e00d6dd2f6e6be75570eea0c74c2473e323f02d",
@@ -2030,7 +3163,7 @@
       "url": "https://juejin.cn/post/7722800244233240576",
       "published_at": "2026-12-27T07:32:07.332Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "98467591bf811c59fed3c1d4353f96979ac52ac1",
@@ -2052,7 +3185,7 @@
       "url": "https://juejin.cn/post/7723059665290969107",
       "published_at": "2026-12-27T07:32:07.332Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "4f8a9de2f9abfdabe0cffcd1c7e3330209108a7c",
@@ -2118,7 +3251,7 @@
       "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0",
       "published_at": "2026-12-27T06:48:48Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "d87338189f00e0999713dd48d246cddd7437490b",
@@ -2130,6 +3263,17 @@
       "published_at": "2026-12-27T06:47:44Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
       "last_seen_at": "2026-12-27T15:10:42.508Z"
+    },
+    {
+      "id": "133001299981e4c1d2e5263ea09fa210c51f4956",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "What is mutation testing?",
+      "url": "https://stryker-mutator.io/docs",
+      "published_at": "2026-12-27T06:47:44Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "be481cd7d3749b3a9b49b016fe8ebc5b810def8c",
@@ -2163,6 +3307,17 @@
       "published_at": "2026-12-27T06:07:41.963Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
       "last_seen_at": "2026-12-27T07:59:36.957Z"
+    },
+    {
+      "id": "1c8ffec9e2efe4b978a52796edb28cc13dbd4563",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "Big Tech's Worst Nightmare Is a Lawyer from New Mexico",
+      "url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb",
+      "published_at": "2026-12-27T06:04:37Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "ed08b1aa382a4b711287d69b7823e6920138ba88",
@@ -2228,7 +3383,7 @@
       "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1",
       "published_at": "2026-12-27T05:35:38.530Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "bdb90f74837182c34201effd545ed7d61e202eea",
@@ -2250,7 +3405,7 @@
       "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
       "published_at": "2026-12-27T05:12:31Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "6f45364e4b406843e2e19b752975958e9f0798e5",
@@ -2261,7 +3416,7 @@
       "url": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4",
       "published_at": "2026-12-27T05:03:41.123Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "e650563d0c884c01f6179d4385c13f1f897722cc",
@@ -2272,7 +3427,7 @@
       "url": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
       "published_at": "2026-12-27T05:01:10Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "a0462be254ef483e360ee64af7a2174e3b030967",
@@ -2283,7 +3438,7 @@
       "url": "https://news.ycombinator.com/item?id=51070459",
       "published_at": "2026-12-27T04:46:00Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "0abe0a73daa593dff47ce3768b7b5edc1d3a9f19",
@@ -2294,7 +3449,7 @@
       "url": "https://tianxingwu.github.io/pages/WorldFlow",
       "published_at": "2026-12-27T04:36:46Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "2284823264c5f50e20b8fc176b314c267aa37f3f",
@@ -2316,7 +3471,7 @@
       "url": "https://jeremycai.com/writing/new-model-decay",
       "published_at": "2026-12-27T04:25:33Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "8c329fb6e93eaac7bd27ff6600460797666b818b",
@@ -2349,7 +3504,7 @@
       "url": "https://osaidefense.org/",
       "published_at": "2026-12-27T04:16:32Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "e265dd3cea8ac254757f5fa1f780530573f8cd36",
@@ -2393,7 +3548,7 @@
       "url": "https://github.com/ghassan-gaidi/parrot",
       "published_at": "2026-12-27T04:11:48Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "b3e97984ef32539f2dafd630bc98c2e01624874e",
@@ -2404,7 +3559,7 @@
       "url": "https://www.producthunt.com/r/AWZ7C5KWBOMYCP",
       "published_at": "2026-12-27T03:59:33.319Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "381e1f27b9b608471a63e671f08510f3fac0f553",
@@ -2415,7 +3570,7 @@
       "url": "https://dither-lang.netlify.app/",
       "published_at": "2026-12-27T03:57:34Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "57d3629b3fd4c40d96343664526673f1cda85388",
@@ -2426,7 +3581,7 @@
       "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
       "published_at": "2026-12-27T03:47:52Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "a9ab76a9bf35809c8edb3f02dcf14a47b51d90ee",
@@ -2459,7 +3614,7 @@
       "url": "https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk",
       "published_at": "2026-12-27T03:35:02Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "f885f2e6c1560c155ecbf96aa6cbd35133d6c154",
@@ -2470,7 +3625,7 @@
       "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble",
       "published_at": "2026-12-27T03:27:47Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "e0e6e206f63452741fabc5ad5ad11be62f986efc",
@@ -2481,7 +3636,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "published_at": "2026-12-27T03:17:50Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "008f31ddf2b71d91d3bbcf175f514b532671e664",
@@ -2514,7 +3669,7 @@
       "url": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf",
       "published_at": "2026-12-27T02:56:20Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "84d224c082632f3ac1eea14962b345f80743dc8f",
@@ -2536,7 +3691,7 @@
       "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
       "published_at": "2026-12-27T02:55:38.388Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "8580c75300d844cd23e2cee999a5c2335f4290fb",
@@ -2569,7 +3724,7 @@
       "url": "https://github.com/zhengnanli/round-gauge",
       "published_at": "2026-12-27T02:35:48Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "4ef400a3c313197e3eaed0f85a2bb21d3355dc8c",
@@ -2591,7 +3746,7 @@
       "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
       "published_at": "2026-12-27T02:28:47Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "7b08e0e177988514b741fe2603e727fec9806196",
@@ -2616,6 +3771,17 @@
       "last_seen_at": "2026-12-27T07:59:36.957Z"
     },
     {
+      "id": "28bdf571b4bfd646df5f243153bf8f883701295c",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "Stumber – I built something like the old StumbleUpon",
+      "url": "https://stumbler.cc/",
+      "published_at": "2026-12-27T02:09:12Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
       "id": "8ba23c3b698b2085aa65e07a25cec3be194a2e23",
       "site_id": "zeli",
       "site_name": "Zeli",
@@ -2624,7 +3790,7 @@
       "url": "https://www.reddit.com/r/pcmasterrace/comments/1ykzg1h/seagate_destroyed_my_limited_edition_cyberpunk",
       "published_at": "2026-12-27T02:07:54Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "66492b129bb4e72cd0a0a8f494347523c504edfa",
@@ -2635,7 +3801,7 @@
       "url": "https://mp.weixin.qq.com/s/M80BQZgbzr210HSzUKdFIA",
       "published_at": "2026-12-27T02:07:49Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "8c3baa5c1ea285e9fa5cf726b3cfb0ea38f953a5",
@@ -2646,7 +3812,7 @@
       "url": "https://mp.weixin.qq.com/s/315cLRB081h5pAuEDyHIUw",
       "published_at": "2026-12-27T02:02:42Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "775e71c76486f926927b261078cfb43ba0fbda72",
@@ -2657,7 +3823,7 @@
       "url": "https://mp.weixin.qq.com/s/w5emhnVT5UH1qILEMETEdQ",
       "published_at": "2026-12-27T02:02:42Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "847aafddeaf2d6285a4e5b0c587f0ac239f2e5b5",
@@ -2668,7 +3834,7 @@
       "url": "https://sic.pm/about/purpose",
       "published_at": "2026-12-27T01:59:18Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "521edb9fd5cafe05f82ced9e31fb9e4b2a5d9acc",
@@ -2701,7 +3867,7 @@
       "url": "https://mp.weixin.qq.com/s/PTVaEmMuhHqgfnzl4iscdg",
       "published_at": "2026-12-27T01:50:32Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "f92e7039bbe079b7486dd570fa0712148366e327",
@@ -2712,7 +3878,7 @@
       "url": "https://mp.weixin.qq.com/s/XG_xZCAIR8jJsqyGK5CR6A",
       "published_at": "2026-12-27T01:44:40Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "8cb42c067c1b8b1efb7481577a0d962c2165829a",
@@ -2789,7 +3955,7 @@
       "url": "https://news.slashdot.org/story/26/12/27/0018234/china-eliminates-thousands-of-higher-education-majors-to-focus-on-ai",
       "published_at": null,
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "be9f7f93b7a9315902b544f005943f7c2caf0c2b",
@@ -2800,7 +3966,7 @@
       "url": "https://hardware.slashdot.org/story/26/12/26/2051211/thieves-are-stealing-chips-worth-millions-of-dollars-staight-from-delivery-trucks",
       "published_at": null,
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "18ee3b97a67871835c20d6037cd2a76e74e5149b",
@@ -2811,7 +3977,7 @@
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
       "published_at": null,
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "6e8a0aa04c1045026f45024c171d4dfc734546ef",
@@ -2822,7 +3988,7 @@
       "url": "https://www.androidpolice.com/forget-spotify-wrapped-gemini-build-2026-recap",
       "published_at": null,
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "ac462569b215626714967a64134b5e8852d83376",
@@ -2965,7 +4131,7 @@
       "url": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update",
       "published_at": "2026-12-27T00:58:06Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "ca4edd28ca3dee07deb3432f2ee9d125bc0205cc",
@@ -2976,7 +4142,7 @@
       "url": "https://github.com/patrickdevivo/askgit",
       "published_at": "2026-12-27T00:53:49Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "e0524d0b4cc012daeb20da28cde8dd9c730ddfc4",
@@ -2987,7 +4153,7 @@
       "url": "https://mp.weixin.qq.com/s/Xkps-lfUT_bGTzcfW0Z9WA",
       "published_at": "2026-12-27T00:49:40Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "3af4b1bbca9f7aab7e7bf1af6097d63a4af27606",
@@ -2998,7 +4164,7 @@
       "url": "https://mp.weixin.qq.com/s/EidfSslhMLuEsH2qxVNJdw",
       "published_at": "2026-12-27T00:49:40Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "66408074d97207d1f65c87b8365f05986c16c7cb",
@@ -3009,7 +4175,7 @@
       "url": "https://mp.weixin.qq.com/s/zOUn9trRFGsbk-zjwi913A",
       "published_at": "2026-12-27T00:49:40Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "d8b0a5d6676c9151c39610c4bb7b138215fb2f13",
@@ -3042,7 +4208,7 @@
       "url": "https://mp.weixin.qq.com/s/gQXFHXIl5_TKfw9YvmXQ7w",
       "published_at": "2026-12-27T00:33:57Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "6af272eb5c0c1dd6cd48285b2b66d1d31adc8540",
@@ -3053,7 +4219,7 @@
       "url": "https://mp.weixin.qq.com/s/i3P8G65Oc2NIMZhdwM2c-Q",
       "published_at": "2026-12-27T00:33:57Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "97a74a5d999cc1992bc35c0def0c5ee4e3924bfb",
@@ -3064,7 +4230,7 @@
       "url": "https://mp.weixin.qq.com/s/igbvYucHG-9GJ-AUarmS_g",
       "published_at": "2026-12-27T00:32:54Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "83843199614f2463d240347edde27b5d4c16212a",
@@ -3108,7 +4274,7 @@
       "url": "https://mp.weixin.qq.com/s/lXpXddBW5KfVAdonISVskg",
       "published_at": "2026-12-27T00:27:28Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "3798fe798ad2b2401f57015353b2df69750beb49",
@@ -3119,7 +4285,7 @@
       "url": "https://mp.weixin.qq.com/s/CN4Z4iC17jMWQsu-nBOvmw",
       "published_at": "2026-12-27T00:27:28Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "24f3528282a26c8313d559cdbede39535bf5adde",
@@ -3130,7 +4296,7 @@
       "url": "https://mp.weixin.qq.com/s/WaCbUcysa6BekABo6YRQ3A",
       "published_at": "2026-12-27T00:27:28Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "ffdfb9c5405bdd8530343a894e5a990a5fde774b",
@@ -3141,7 +4307,7 @@
       "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028",
       "published_at": "2026-12-27T00:26:40Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "ca9816d19333530b5bf142346850253f289c8061",
@@ -3196,7 +4362,7 @@
       "url": "https://www.phoronix.com/review/bcachefs-openzfs-2026",
       "published_at": "2026-12-26T23:58:07Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "c4f3d501ed3864e0193ea15dc7ed65d8593c62c4",
@@ -3207,7 +4373,7 @@
       "url": "https://mp.weixin.qq.com/s/Fv4NdoIslf92zCYAlDNUTw",
       "published_at": "2026-12-26T23:56:13Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "e80bbfcbd701ba622e30036aeef55d0a3b452491",
@@ -3218,7 +4384,7 @@
       "url": "https://mp.weixin.qq.com/s/FzepfccwkZaixrMRIjLP0g",
       "published_at": "2026-12-26T23:56:13Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "7e74b7bc2527ece134d644e1a549d0a2f95d2244",
@@ -3229,7 +4395,7 @@
       "url": "https://mp.weixin.qq.com/s/sbCgEkEbYS9QG-9Ym4Q2OQ",
       "published_at": "2026-12-26T23:56:13Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "c244fc719018f43f40c563142c97ccfd2120afa4",
@@ -3240,7 +4406,7 @@
       "url": "https://www.japantimes.co.jp/business/2026/12/27/tech/ai-toys-china-safety-concerns",
       "published_at": "2026-12-26T23:55:00Z",
       "first_seen_at": "2026-12-27T15:10:42.508Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "2e5cb6c6e4d4e053284c49e971dfbc7c9065a40b",
@@ -3251,7 +4417,7 @@
       "url": "https://mp.weixin.qq.com/s/ALrJgEDYti5gg6T3hVmsdg",
       "published_at": "2026-12-26T23:54:47Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "a50e31c12dc50d0bc3abbd37f2ce76ed24ecb49b",
@@ -3262,7 +4428,7 @@
       "url": "https://mp.weixin.qq.com/s/K7bBLTtdsvVmSkBCYAHfjw",
       "published_at": "2026-12-26T23:54:47Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "a46b0f11d9bc45f14704446cdd6f67dc0dcd73ec",
@@ -3273,7 +4439,7 @@
       "url": "https://latent.space/p/goodfire-2",
       "published_at": "2026-12-26T23:44:20Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "4f7be03d3acc247f7ee75007c767e96f7cfcef30",
@@ -3295,7 +4461,7 @@
       "url": "https://twitter.com/johnrush/status/2136498056757473583",
       "published_at": "2026-12-26T23:42:34Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "64c886522cd02f22ff46bc055d19538efb8fc88b",
@@ -3306,7 +4472,7 @@
       "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "published_at": "2026-12-26T23:38:35Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "794e40f65f6bb4ca0ef753711ed6152da9bb138b",
@@ -3317,7 +4483,7 @@
       "url": "https://mp.weixin.qq.com/s/bGWapb6uzNwqYlmDZqwYqQ",
       "published_at": "2026-12-26T23:37:54Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "566b8fbd026bd4c4b4d655ddd45161be974a9479",
@@ -3328,7 +4494,7 @@
       "url": "https://mp.weixin.qq.com/s/tZUMQBouJAiHM7MSMoeagw",
       "published_at": "2026-12-26T23:37:54Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "8b44d088df452da3ec769a01a7c64c093e38cb0c",
@@ -3339,7 +4505,7 @@
       "url": "https://mp.weixin.qq.com/s/BCXQ-d8bJP8dOf6phL_Zpw",
       "published_at": "2026-12-26T23:37:54Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "0678ed8baae303c6c3b1176adf0322c11edff15a",
@@ -3350,7 +4516,7 @@
       "url": "https://mp.weixin.qq.com/s/-fe6AsMXxfP-Yfj8EUvpxA",
       "published_at": "2026-12-26T23:36:03Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "07b3f8604d70190924cfb9b905f3882c2500b067",
@@ -3361,7 +4527,7 @@
       "url": "https://mp.weixin.qq.com/s/R9VxH0IHieXqaCD5L3Btjw",
       "published_at": "2026-12-26T23:36:03Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "d41135d148124d3348fdb2dc5e859f82db8b957a",
@@ -3372,7 +4538,7 @@
       "url": "https://mp.weixin.qq.com/s/-juFGo5jnjdpVaOUAQuIyg",
       "published_at": "2026-12-26T23:36:03Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "e1a3f8be807be08a23046cef59fa837a877f863e",
@@ -3394,7 +4560,7 @@
       "url": "https://mp.weixin.qq.com/s/ZuIRCvEb3Pjikv1bZH8h-Q",
       "published_at": "2026-12-26T23:31:25Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "23fc202fb16955053d33165ff4576cb5c339262f",
@@ -3405,7 +4571,7 @@
       "url": "https://mp.weixin.qq.com/s/H4HmamVxBtkq-HMv6tbt_g",
       "published_at": "2026-12-26T23:31:25Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "3417df3608379a733a198cf7f20f14a2c03f2e62",
@@ -3416,7 +4582,7 @@
       "url": "https://mp.weixin.qq.com/s/UVpkFDAMVI8OT-RG_BZxRw",
       "published_at": "2026-12-26T23:30:00Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "52c2254545e604133cd9277bd90ce9aece8caeac",
@@ -3438,7 +4604,7 @@
       "url": "https://mp.weixin.qq.com/s/DxAVQAopMAxmV1e1c0q1cA",
       "published_at": "2026-12-26T23:22:27Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "5385f9f221155971327736c2362471c24ffcb4d0",
@@ -3449,7 +4615,7 @@
       "url": "https://mp.weixin.qq.com/s/9I_5c0ueziF_OuVfR7CYyA",
       "published_at": "2026-12-26T23:22:27Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "c53a3295a36197d8594862debf69df9f608f24f1",
@@ -3460,7 +4626,7 @@
       "url": "https://mp.weixin.qq.com/s/9JBJSUy7rUtGwrw3e8vVIg",
       "published_at": "2026-12-26T23:22:27Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "c13673e6aeb94f903138841842089806a301103c",
@@ -3471,7 +4637,7 @@
       "url": "https://mp.weixin.qq.com/s/c3UBvT3UtSE9Kl8BwXc7xg",
       "published_at": "2026-12-26T23:20:15Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "b7977b0a6ba262372f8a9ae5794ea64613ee9f8b",
@@ -3482,7 +4648,7 @@
       "url": "https://mp.weixin.qq.com/s/ejMVuRiyDkdXadjFOPzKOA",
       "published_at": "2026-12-26T23:20:15Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "7dcffbb34364f429b63dae3964ca28157e0b6027",
@@ -3493,7 +4659,7 @@
       "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
       "published_at": "2026-12-26T23:19:56Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "01f689e5b1580a4fd11582107e3311b6a358b0be",
@@ -3504,7 +4670,18 @@
       "url": "https://mp.weixin.qq.com/s/oetYbJGQLuiR2i3fbtHCiQ",
       "published_at": "2026-12-26T23:17:55Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "f5c170c2f2d6db26e10b9b68a2f2260039f3687c",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+      "published_at": "2026-12-26T23:15:34Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "156bc400440e15bb7eb6bde37cc481bf8312897d",
@@ -3515,7 +4692,7 @@
       "url": "https://mp.weixin.qq.com/s/cBoXcWTgYXFcI2HIvtKqLA",
       "published_at": "2026-12-26T23:15:09Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "fffbc933ee6e46d393bb73457ee7aab1a9bb2776",
@@ -3537,7 +4714,7 @@
       "url": "https://mp.weixin.qq.com/s/k5Udhkms6hxiwMvUXPXW5Q",
       "published_at": "2026-12-26T23:08:59Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "cbe16103e6559c67d07275787fe1032c0b19e845",
@@ -3548,7 +4725,7 @@
       "url": "https://mp.weixin.qq.com/s/1gCbxtGllMLqWHR0bdgelw",
       "published_at": "2026-12-26T23:08:59Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "e12d96a1d85a7a1f9e0c791b719cf98ff3649b4e",
@@ -3559,7 +4736,7 @@
       "url": "https://mp.weixin.qq.com/s/GcuOmSLC_SDSCb1LTHDwWw",
       "published_at": "2026-12-26T23:08:59Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "3d65496bec2efcb275049eaa7671075f4f415927",
@@ -3570,7 +4747,7 @@
       "url": "https://mp.weixin.qq.com/s/-5FhcUwbMEVdLqg5ePQKRg",
       "published_at": "2026-12-26T23:08:59Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "2f1472c78cdd871d7d80ef9cab81fbe81e7bae10",
@@ -3581,7 +4758,7 @@
       "url": "https://mp.weixin.qq.com/s/DhZuUwezwD_4M8PkbGXQXg",
       "published_at": "2026-12-26T23:04:42Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "4c1da80a66f6e12a1a4c182d06508ddcc0e80ad9",
@@ -3636,7 +4813,18 @@
       "url": "https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support",
       "published_at": "2026-12-26T22:38:20Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "284f39cfca416a394aeade4ad3de59140324415e",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "Mars Cannot Be Observed",
+      "url": "https://erwinflaming.ca/mars",
+      "published_at": "2026-12-26T22:05:23Z",
+      "first_seen_at": "2026-12-27T20:16:57.267Z",
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "2ab588df7b98dd8c425b4fbab7790a1f8d93aaa9",
@@ -3658,7 +4846,7 @@
       "url": "https://obsidian.md/2026",
       "published_at": "2026-12-26T21:54:54Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "72beb73001f892f8e6c454d93dbc8ca94b065316",
@@ -3713,7 +4901,7 @@
       "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi",
       "published_at": "2026-12-26T21:38:21Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "42867028e79ce49abdb8c1266b18dda908e95ff3",
@@ -3735,7 +4923,7 @@
       "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
       "published_at": "2026-12-26T21:27:34Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "6158ee3b190abfec9587f86001d80266a885d211",
@@ -3768,7 +4956,7 @@
       "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
       "published_at": "2026-12-26T21:18:28Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "5352f301dcf249894ac019c4b103c8dbb2151970",
@@ -3790,7 +4978,7 @@
       "url": "https://arslan.io/2026/12/25/embrace-the-suck",
       "published_at": "2026-12-26T21:16:53Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "f124d6be95c75b904c026195d8afceac674ccc54",
@@ -3812,7 +5000,7 @@
       "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
       "published_at": null,
       "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "d830d6b555004b826931079b662a0833d4c388f6",
@@ -3823,7 +5011,7 @@
       "url": "https://news.slashdot.org/story/26/12/26/1749259/fsf-christmas-message-ai-is-changing-the-internet-and-hurting-small-organizations",
       "published_at": null,
       "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "2da2c9ab6187cf3eca648909a7fa0c2f2976d795",
@@ -3834,7 +5022,7 @@
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
       "published_at": null,
       "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "8a1d80288f93be843471af04dd8c7abf840321d6",
@@ -3845,7 +5033,7 @@
       "url": "https://mashable.com/life/ai-slop-christmas-gift-social-media-reactions",
       "published_at": null,
       "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "1f434c18c50fc4f8992e6aadc63b635455281af7",
@@ -3856,7 +5044,7 @@
       "url": "https://mashable.com/life/geronimo-stilton-ai-generated-christmas-special-backlash",
       "published_at": null,
       "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "15ecf670b42b9190719f1340301212733f6424fe",
@@ -3867,7 +5055,7 @@
       "url": "https://thenextweb.com/news/ai-data-centre-approvals-outgoing-us-officials",
       "published_at": null,
       "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "19ddcbe16db0630161bcdcf37b347e919e9d7109",
@@ -3881,17 +5069,6 @@
       "last_seen_at": "2026-12-27T15:10:42.508Z"
     },
     {
-      "id": "ba6710c7eb67044d807d8aecd2d9d12103fe49e2",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "The Next Web",
-      "title": "Iran threatens US AI investments in the Middle East if strikes resume",
-      "url": "https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
       "id": "cdbc512869d84e4de26237dbb6175624cd052433",
       "site_id": "techurls",
       "site_name": "TechURLs",
@@ -3900,7 +5077,7 @@
       "url": "https://www.androidpolice.com/google-search-edits-photos-now-so-i-tested-it-against-google-photos-and-gemini",
       "published_at": null,
       "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "ed8bb38e8ca153e77c8bffdd5355b1256d98d5aa",
@@ -3911,7 +5088,7 @@
       "url": "https://www.androidpolice.com/claude-duet-wrong-use-60-hours-what-not-to-do",
       "published_at": null,
       "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "f4efc891a1bad324f20f454c83a5ebe7b87988f6",
@@ -3922,7 +5099,7 @@
       "url": "https://www.techmeme.com/261226/p9",
       "published_at": null,
       "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "8ba76adfdaa7b604ae351c7d1b46a387d3531295",
@@ -3933,7 +5110,18 @@
       "url": "https://www.techmeme.com/261226/p8",
       "published_at": null,
       "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
+    },
+    {
+      "id": "ba6710c7eb67044d807d8aecd2d9d12103fe49e2",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "The Next Web",
+      "title": "Iran threatens US AI investments in the Middle East if strikes resume",
+      "url": "https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc",
+      "published_at": null,
+      "first_seen_at": "2026-12-26T21:14:55.865Z",
+      "last_seen_at": "2026-12-27T07:59:36.957Z"
     },
     {
       "id": "1cfc32ee8925f8599b167d5b55ab47ade6b8046d",
@@ -4043,7 +5231,7 @@
       "url": "https://mtlynch.io/tinypilot-redesign",
       "published_at": "2026-12-26T20:59:48Z",
       "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "ed41e59b53b6c095668ddaf76f5ef43b239b5a6a",
@@ -4087,7 +5275,7 @@
       "url": "https://ukpirateradio.co.uk/",
       "published_at": "2026-12-26T20:44:20Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "ffcf07736652b1376522d49c20cd32b082099381",
@@ -4120,7 +5308,7 @@
       "url": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker",
       "published_at": "2026-12-26T20:31:15Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     },
     {
       "id": "3fa73911e8755ccb4e2cd90d882f7d831080fb8a",
@@ -4142,1305 +5330,7 @@
       "url": "https://rysana.com/ftlc",
       "published_at": "2026-12-26T20:23:20Z",
       "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "8b640ebd7f6f1d240e6652cf25a484ef27981afc",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "seekingalpha.com",
-      "title": "中国承诺，若美国通过芯片出口法案，将采取报复措施 - Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4686745-china-vows-retaliatory-moves-over-us-chip-export-bill",
-      "published_at": "2026-12-26T20:16:01.846Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "675085f69ffceaa99052ec8c9f2ce118515e51be",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "news.ycombinator.com",
-      "title": "Ask HN: 无视即将到来的 AI 就业末日，是一种理性的策略吗？",
-      "url": "https://news.ycombinator.com/item?id=51066065",
-      "published_at": "2026-12-26T20:15:59.855Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "b4982ef69ccdd26d0011f83a4006fe1d6ad8e88b",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
-      "url": "https://news.ycombinator.com/item?id=51066065",
-      "published_at": "2026-12-26T20:14:06Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "6a3a428c9e9be97e03cb9b1bd29d19c8e09e991a",
-      "site_id": "zeli",
-      "site_name": "Zeli",
-      "source": "Hacker News · 24h最热",
-      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
-      "url": "https://github.com/MuhammadSadiyev/zllm",
-      "published_at": "2026-12-26T20:11:08Z",
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "f8d30c16d457b698ca21a4183d71786c502eff2a",
-      "site_id": "zeli",
-      "site_name": "Zeli",
-      "source": "Hacker News · 24h最热",
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview",
-      "published_at": "2026-12-26T20:01:22Z",
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "bf1553960d3f8dfcd3b6ab56cade9d8842ea9a8b",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "Some Conspiracies Are Real – Tim Maudlin on Epstein, Watergate, Aliens, AI, God [video]",
-      "url": "https://www.youtube.com/watch?v=H4dNfIoryUg",
-      "published_at": "2026-12-26T20:00:06Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "3b0f5232929f487316571c6959aa3051e3841b4d",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "github.com",
-      "title": "Show HN: Argus Guard 4B——用于防范提示注入和越狱攻击的开放式防护模型",
-      "url": "https://github.com/Jalendar10/argus-guard",
-      "published_at": "2026-12-26T19:59:34.893Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "cfa1c5c99d40ee53d6efcc7beaa8093affcc3da6",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "Meredith Whittaker on agentic AI and Recall [video]",
-      "url": "https://www.youtube.com/watch?v=p4rUYLLn2qs",
-      "published_at": "2026-12-26T19:49:49Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "6a8a0102d162fe90cccb60d92dd043e0306522a7",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "Why biology won't fall to AI the way math did",
-      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-      "published_at": "2026-12-26T19:49:28Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "3161b7a89d40eb8a472cd8145fe98335172da144",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "www.fool.com",
-      "title": "一个即将破裂的泡沫（不，不是AI）威胁着要重创唐纳德·特朗普总统的经济，以及在他执政期间蓬勃发展的牛市——时间来到2027年 - The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/26/a-bursting-bubble-not-ai-threatens-to-crush-donald-trump-economy-and-bull-market-in-2027",
-      "published_at": "2026-12-26T19:43:32.568Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "42fc86c6693991c00e8a0ccd487d20ecf8e742b0",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "stevekrouse.com",
-      "title": "一种用于可塑软件的协议",
-      "url": "https://stevekrouse.com/fabric",
-      "published_at": "2026-12-26T19:43:32.564Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "c260fcff7b3d7d67cf3d1a480e8a6a68b72dd82a",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "aaronfeller.substack.com",
-      "title": "生物学的苦涩教训：算力并非总能胜出",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "published_at": "2026-12-26T19:43:32.368Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "88f0b1a0d0d843c1339372d44cf8debe7eb72869",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "Faith leaders warn AI personhood would harm society",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-      "published_at": "2026-12-26T19:36:52Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "b8d8d07dddb6811643168966747e5b1b873c9849",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "finance.yahoo.com",
-      "title": "Anthropic流通股中有19%被卖空，是SpaceX的六倍 - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/19-anthropic-float-sold-short-152331074.html",
-      "published_at": "2026-12-26T19:27:43.787Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "f974998a88a507e057e385bed225b847e9d86dd8",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "github.com",
-      "title": "Show HN: 通过 Python 或 AI 智能体控制 OBSBOT Tiny 2 网络摄像头",
-      "url": "https://github.com/dougcalobrisi/obsbot-tiny2",
-      "published_at": "2026-12-26T19:27:43.741Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "d5b33d636cde6bde441c7c64231f53591ebde25e",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "news.ycombinator.com",
-      "title": "Ask HN: 对 Flowtru 的反馈——面向非技术用户的模块化 AI 微工具平台？",
-      "url": "https://news.ycombinator.com/item?id=51065358",
-      "published_at": "2026-12-26T19:27:43.517Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "40892be2ae698e07a6b987346a8527c781ce3c18",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "Every AI Tool You Need in 2027",
-      "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-      "published_at": "2026-12-26T19:20:31Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "4c4a80737542cb137cac701eaa54f46a7f2ad6c0",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "Show HN: Control an OBSBOT Tiny 2 webcam from Python or an AI agent",
-      "url": "https://github.com/dougcalobrisi/obsbot-tiny2",
-      "published_at": "2026-12-26T19:19:30Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "438ec2445f131c4865aa6abcfac7d25dd38138fb",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "Ask HN: Feedback on Flowtru – Modular AI micro-tool hub for non-technical users?",
-      "url": "https://news.ycombinator.com/item?id=51065358",
-      "published_at": "2026-12-26T19:18:49Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "b107e5aa7d66d52d967cb981c22e067ab8c756ea",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "PixelDrawer: Giving AI agents pixel-level control over sprite animations",
-      "url": "https://llazzaro.itch.io/pixeldrawer/devlog/1915891/how-to-keep-pixel-art-stable-with-an-ai-agent-in-pixeldrawer",
-      "published_at": "2026-12-26T19:16:10Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "62cffd87da994c92e7d4cd32e336b8c129d89e33",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "Caixin: Hackers used AI to break into bank links at 50 Chinese payment firms",
-      "url": "https://chinatter.com/p/weibo-5380508830925115",
-      "published_at": "2026-12-26T19:15:52Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "4111d440820e492497bb72ac6534d79d60aa6263",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "gizmodo.com",
-      "title": "AI 是否刚刚帮助在 1968 年阿波罗 8 号照片中发现了一次中国核弹试验？ - Gizmodo",
-      "url": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
-      "published_at": "2026-12-26T19:11:44.283Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "f0b321a2c7219eee9571e97479ead282297f9a55",
-      "site_id": "zeli",
-      "site_name": "Zeli",
-      "source": "Hacker News · 24h最热",
-      "title": "A C++ compiler that is 40 times faster than GCC",
-      "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc",
-      "published_at": "2026-12-26T19:01:49Z",
-      "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "78271d778e04a418967ce0ea5dc2c50efecbe1ac",
-      "site_id": "zeli",
-      "site_name": "Zeli",
-      "source": "Hacker News · 24h最热",
-      "title": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
-      "url": "https://nycoverworld.volkopat.me/",
-      "published_at": "2026-12-26T18:58:43Z",
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "6f786813a088fbf25f0b8eb46c56600e59efe159",
-      "site_id": "zeli",
-      "site_name": "Zeli",
-      "source": "Hacker News · 24h最热",
-      "title": "Women 'groomed' by their female therapists",
-      "url": "https://www.theguardian.com/society/2026/dec/26/she-said-your-eyes-just-took-my-breath-away-the-women-groomed-by-their-female-therapists",
-      "published_at": "2026-12-26T18:57:33Z",
-      "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "a8289f7b58867e1e1d769c132f221e03368caf95",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "Kray: An open-source K8s CLI for AI agents",
-      "url": "https://www.groundcover.com/blog/introducing-kray-a-k8s-cli-for-ai-agents",
-      "published_at": "2026-12-26T18:57:25Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "70ba1c2f7dab24bc2302fcc532348ee8e6e68d97",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "AI Zeitgeist 2026",
-      "url": "https://orasik.github.io/ai-zeitgeist-2026",
-      "published_at": "2026-12-26T18:44:43Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "19a74196fa252f3e70add065077e0c03508abfcb",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "github.com",
-      "title": "Show HN: Job Scout——一款用于发现工作的开源 Python 工具包",
-      "url": "https://github.com/Saptami191/Job-search",
-      "published_at": "2026-12-26T18:39:34.003Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "9443d19e7c3b68b11f2fe7c0e5f1d22a32ab6ea0",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "github.com",
-      "title": "Show HN: Jaywalk——一款采用近期由智能体构建的 3D 城市的开源驾驶模拟器",
-      "url": "https://github.com/nuwandavek/jaywalk",
-      "published_at": "2026-12-26T18:39:33.999Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "57810e17d230c03a3af20af175d66c77f6913b68",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "finance.yahoo.com",
-      "title": "别只盯着 Alphabet：伯克希尔·哈撒韦最大的 AI 机遇或许就在眼前 - Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/forget-alphabet-berkshire-hathaways-biggest-183502943.html",
-      "published_at": "2026-12-26T18:23:34.156Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "b64d2db402cbb666af2fec0ce8c2be1289c51a7f",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "www.wdsu.com",
-      "title": "有助于阻止网络攻击的简单步骤 - WDSU",
-      "url": "https://www.wdsu.com/article/ai-driven-cyberattacks-rise-across-us-1797872350/74761573",
-      "published_at": "2026-12-26T18:23:34.153Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "1db719af35cf27c7a0db3933c3e34c5cf0afffd6",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "github.com",
-      "title": "Show HN: 心智万神殿——本地 LLM 的 0 美元持续学习睡眠/记忆",
-      "url": "https://github.com/luco-ship-it/pantheon-of-mind",
-      "published_at": "2026-12-26T18:23:34.115Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "76f933e1e5702aee143de986645490621850e925",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "bigthink.com",
-      "title": "人工智能正让一切听起来都一样",
-      "url": "https://bigthink.com/history-society/ai-is-making-everything-sound-the-same",
-      "published_at": "2026-12-26T18:07:41.100Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "cbf0dd0427d381790800d7b24d7d9afe8f908185",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "finance.yahoo.com",
-      "title": "2027年涨势开启前值得买入的4只AI股票 - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/top-4-ai-stocks-buy-092202628.html",
-      "published_at": "2026-12-26T18:07:40.782Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "5b6862fa6f77a30057c2beff6c212fef40224686",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "www.wesh.com",
-      "title": "有助于阻止网络攻击的简单步骤 - WESH",
-      "url": "https://www.wesh.com/article/ai-driven-cyberattacks-rise-across-us-1797872350/74761573",
-      "published_at": "2026-12-26T18:07:40.596Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "e682e54cc8f77b37fc524a4f4e1755d6a0fa9eb7",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "The AI Guide for People Who Don't Trust AI Companies",
-      "url": "https://www.youtube.com/watch?v=JPr3IV1Ww9Q",
-      "published_at": "2026-12-26T17:49:37Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "154c2982a07f59a51731ea4acf60d21a30563c90",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "ARTEX: AI Penetration Testing",
-      "url": "https://artex.lol/ai-penetration-testing",
-      "published_at": "2026-12-26T17:47:13Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "1eb582c8c5287bd8b862ee6985f7c57235028b9c",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "vrroom.github.io",
-      "title": "Show HN: 每个手势都很重要：教 AI 识别印度手语",
-      "url": "https://vrroom.github.io/everysigncounts",
-      "published_at": "2026-12-26T17:35:38.894Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "aecd1a90463c858fa159c5df0cefacc4c2d8f1ab",
-      "site_id": "zeli",
-      "site_name": "Zeli",
-      "source": "Hacker News · 24h最热",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "published_at": "2026-12-26T17:35:31Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "b2c880ba0a1d488d9cec18f92c6a13666a439422",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "Show HN: Every Sign Counts: Teaching AI to Recognize Indian Sign Language",
-      "url": "https://vrroom.github.io/everysigncounts",
-      "published_at": "2026-12-26T17:28:13Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "0b0ad3d1b538f34d36c1e43fb74c75d3958e3a86",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "published_at": "2026-12-26T17:23:59Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "e9a1b5f73c01645266f1c1517809c48b90730a28",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "finance.yahoo.com",
-      "title": "埃隆·马斯克称，利用太阳能运行的人工智能能力可能“比人类高出数千万亿倍”，他已在太空为此布局 - Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-ai-running-114506072.html",
-      "published_at": "2026-12-26T17:19:49.785Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "8cff7e04b24ea3611cc7a57c317174051df187cd",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "news.ycombinator.com",
-      "title": "Ask HN: 如何促进定制软件创意的分享？",
-      "url": "https://news.ycombinator.com/item?id=51063698",
-      "published_at": "2026-12-26T17:19:49.729Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "epoch.ai",
-      "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "published_at": "2026-12-26T17:19:49.725Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "015bd738ce6528c366e19b49c444f60dd7227a25",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "juejin",
-      "title": "我给 AI 塞了整份代码库，它却把三条消息前的约束忘了",
-      "url": "https://juejin.cn/post/7722742431655034906",
-      "published_at": "2026-12-26T17:10:52.660Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "4b21551d82eff11f86ccaba38cbe2a9f91fc480b",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "juejin",
-      "title": "一个外包程序员的 AI 自救实战",
-      "url": "https://juejin.cn/post/7722800244233355264",
-      "published_at": "2026-12-26T17:10:52.660Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "144aec4203f0473805df2363329b3957847610f2",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "producthunt",
-      "title": "Google Flow Agent",
-      "url": "https://www.producthunt.com/products/google-flow",
-      "published_at": "2026-12-26T17:10:52.660Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "f59adf6f81a03a89a14d85b6bc48cd6e53b85a21",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "producthunt",
-      "title": "Second Brain for AI 4.2",
-      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-      "published_at": "2026-12-26T17:10:52.660Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "22af41c359ebd83fc5aaba56472770a030469141",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "producthunt",
-      "title": "GPT-6.2 Cyber",
-      "url": "https://www.producthunt.com/products/openai",
-      "published_at": "2026-12-26T17:10:52.660Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "producthunt",
-      "title": "Figma for ChatGPT",
-      "url": "https://www.producthunt.com/products/figma",
-      "published_at": "2026-12-26T17:10:52.660Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "edecfc75cccd135ab5c9d883414cc3f4e273b59a",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "producthunt",
-      "title": "Sendster AI",
-      "url": "https://www.producthunt.com/products/sendster-ai",
-      "published_at": "2026-12-26T17:10:52.660Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "6d1dac12e661aa2fa56af0b322e02b7adf5347c2",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "juejin",
-      "title": "技术总结|十分钟了解 Agent 驱动软件工程的20种模式",
-      "url": "https://juejin.cn/post/7723090322436374578",
-      "published_at": "2026-12-26T17:10:52.660Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "abf7329de4aa7fbe27786cfd4c75deb2208ee182",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "juejin",
-      "title": "这一年，我们问了 AI 无数个问题。年底了，换它说说我们吧。",
-      "url": "https://juejin.cn/post/7722361902845034496",
-      "published_at": "2026-12-26T17:10:52.660Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "abbbabd5fd71965ab77aba48243186e540027aec",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "juejin",
-      "title": "别急着改代码：AI 编程里，规范才是该长期维护的源码",
-      "url": "https://juejin.cn/post/7722423112957542409",
-      "published_at": "2026-12-26T17:10:52.660Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "31ea3e3ef6699bcd445b0277e07212e9f04792ec",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Wired",
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "fb52e6f8207809de184b7c1711f29d375ba8d2fd",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Slashdot",
-      "title": "Pope Leo, UK King Charles Warn AI Threatens Humanity",
-      "url": "https://entertainment.slashdot.org/story/26/12/26/1429242/pope-leo-uk-king-charles-warn-ai-threatens-humanity",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "dc8761079bbe31d40581e1852fc3db12437722af",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Mashable",
-      "title": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97",
-      "url": "https://mashable.com/tech/dec-26-1minai-advanced-business-plan-lifetime-subscription",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "a73a59c6c5e17eec00b8deb638a7b6e81cda7aaf",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "The Next Web",
-      "title": "US hospital group Orlando Health believes it has contained an AI attack",
-      "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "7ba01fe429c3f1d9f4c3bd37e039fd69eed58cc3",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "The Next Web",
-      "title": "Konecta founders to retake call centre giant in €1.15bn debt deal",
-      "url": "https://thenextweb.com/news/konecta-debt-deal-founders-icg-call-centre-ai",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "8dcfe632fcdf2cf2a509a5bc22eb432731704875",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "The Next Web",
-      "title": "Amazon in talks to open its store to Meta and OpenAI agents, FT reports",
-      "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "0adefac7cde2add7b2aade2f030ac26860d76cde",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Android Police",
-      "title": "Claude can build custom Android widgets with a sentence; here's how I use it",
-      "url": "https://www.androidpolice.com/how-to-build-custom-android-widgets-using-claude",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "bb79907bf38753087a138427e2d7a926495496d3",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Android Police",
-      "title": "Dots, Duet, Muse and Grok Bot: What the heck are AI agents, and do you need one?",
-      "url": "https://www.androidpolice.com/do-you-need-an-ai-agent",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "55f4bd06c88f25ac6c95942fa5fa0acbfdcaad1c",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Android Police",
-      "title": "Android's best notification feature is useless when developers refuse to play along",
-      "url": "https://www.androidpolice.com/android-best-notification-feature-useless-developers-refuse-play-along",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T07:59:36.957Z"
-    },
-    {
-      "id": "db093e8283bd2767caabcb869c5ecb2afea128f8",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "MakeUseOf",
-      "title": "Sony’s PlayStation Privacy Policy uses your personal data for AI training, with no way to opt out",
-      "url": "https://www.makeuseof.com/playstations-new-privacy-policy-lets-sony-train-ai-on-your-data-with-no-way-to-opt-out",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "05580fbee765adb9042ffccf5d0fc0783702df3f",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Techmeme",
-      "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
-      "url": "https://www.techmeme.com/261226/p7",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "88214799c7127d662d2adea82e285aebc7b8f600",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Techmeme",
-      "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
-      "url": "https://www.techmeme.com/261226/p6",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "5b95ef5a8d4951d5ff3aa3a859d743a1c9cdba1c",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "掘金 · 人工智能本周最热",
-      "title": "浙大博士生说彻底解决 JEPA，十天后交的作业是五段视频",
-      "url": "https://juejin.cn/post/7722509086142660658",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "72b67be255d4fc3302cff3fe2c58314d8a7a73c4",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "掘金 · 人工智能本周最热",
-      "title": "它先说“我不写”，判词问它敢不敢说“你错了”",
-      "url": "https://juejin.cn/post/7722748406465298473",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "e194dd1a81e38fc93f4843101c70f86ceea65344",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "36氪 · 24小时热榜",
-      "title": "两千多元买「AI主机」还能帮宝妈赚钱？这届骗子连显卡都懒得装了",
-      "url": "https://www.36kr.com/p/4128471156531974",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "bb87e5a4c3c8f457cd2f71d34270562d9be810c4",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Hacker News",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "6cdfdad7b08f80546adf6e8e7d215071e5ca94a5",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Hacker News",
-      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "c2c91bb1a8fe6a50e50110c7d64d0d69d234208f",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Hacker News",
-      "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "7012cddf96ec0cf6938205b479a7d87b50b13cd1",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "The Next Web",
-      "title": "US House plans more bill-drafting staff to handle AI flood, Axios reports",
-      "url": "https://thenextweb.com/news/us-house-ai-written-bills-drafting-staff-axios",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "d5055aa28894f880cfe7cb0f71d951e234bf5f7d",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "TechRadar",
-      "title": "OpenAI GPT-6.3 Astra’s latest trick is playing a vinyl record from a video",
-      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "af2040857bf2b7dc3335ed20921b61efe1006437",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "Readhub · AI",
-      "title": "财新：50 余家第三方支付机构银企直连接口遭攻击，企业账户出现数百万元资金损失",
-      "url": "https://www.odaily.news/newsflash/551311",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "ddf03e64ae53128af92804142f734caa6c7014a3",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "Readhub · AI",
-      "title": "比特币犯罪识别 AI 模型遭数据泄漏质疑，重新测试后 F1 分数从 0.846 降至 0.291",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151316",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "8972baa69292b8d85323c9a01fc938a4f23a988e",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "Readhub · AI",
-      "title": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ",
-      "url": "https://www.ithome.com/1/047/967.htm",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "00b3985095d4415fa25df4358d954559a2266ac9",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "Readhub · AI",
-      "title": "RTX 4070 也能 60 帧实时路径追踪！独立开发者展示 AI 渲染新技术：仅需万个权重",
-      "url": "https://news.mydrivers.com/1/1176/1176264.htm",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "651799812bae47e55c3fb56c548c2018e04a1707",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "Readhub · AI",
-      "title": "九年前的神卡拒绝退役！GTX 1080 Ti 借助 AI 开发 Mod 突破光追限制：原生 1080P 跑出 64 帧",
-      "url": "https://news.mydrivers.com/1/1176/1176290.htm",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "d2b59dbcf31c976e2fe8296ee479c7b8727c9a84",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Hacker News",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "76e583de5013605c1519df3f47b1e9d0aca8b5ca",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Hacker News",
-      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
-      "url": "https://news.ycombinator.com/item?id=51060903",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "ee53c104787a44f6f4a8065f3002fdeecd78f112",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Engadget",
-      "title": "Using ChatGPT in CarPlay is great, but there are some limitations",
-      "url": "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "76f8125ade937c5732d951658426e87c1f57b7b0",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "The Next Web",
-      "title": "China speeds up AI data rules that could spare models built on flawed data",
-      "url": "https://thenextweb.com/news/china-ai-training-data-rules-draft",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "6e2d0c1738751b453706b2caac4acbe44744ad74",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "The Next Web",
-      "title": "Developer plays a vinyl record with an iPhone camera and GPT-6.3 Astra",
-      "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "2c65c6853fc2fdb47290da8a43ffd8ed7d23d509",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "The Next Web",
-      "title": "German voice actors split over Netflix deal that still allows AI training",
-      "url": "https://thenextweb.com/news/german-voice-actors-netflix-ai-training-agreement",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "bb6809fd1f657e3dbebb65885c4ad4c368d73d88",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "The Next Web",
-      "title": "Most people in six countries distrust AI companies, YouGov poll finds",
-      "url": "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "b2619d67688424af1d3cfac69655184ff47482fd",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "The Next Web",
-      "title": "North Korean hackers used US AI to steal faces and crypto, WSJ reports",
-      "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "dd89878650cca801b03ce4321e7ed8d126adfb3a",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "The Next Web",
-      "title": "Claude Opus silently cut protein data, a Stanford researcher says",
-      "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "a3071b3bd2c3d2391caa4c3ed7ebd6bf52b0e8e4",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "TechRadar",
-      "title": "OpenAI shares bizarre images of its AI agent wedding so you can catch up",
-      "url": "https://www.techradar.com/ai-platforms-assistants/openai/disappointed-you-werent-invited-to-the-big-ai-agent-wedding-openai-has-shared-some-bizarre-images-of-the-event-so-you-can-catch-up",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "5d2ce1ecf45a58b976fb81485fd473c6c1a7dd66",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Business Insider",
-      "title": "Meet the coders searching for AI-proof careers in unexpected places",
-      "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "0ecbe7c8fdd91fc2b9a035cdb9e56868cf8870d5",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "Readhub · AI",
-      "title": "卷不过 Seedance 们，第一批 AI 视频独角兽都进厂拧螺丝了",
-      "url": "https://www.huxiu.com/article/4917256.html?f=rss",
-      "published_at": null,
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "0c2b62d08016348acc16c4390042e440fc61b72a",
-      "site_id": "opmlrss",
-      "site_name": "OPML RSS",
-      "source": "Hacker News Newest AI",
-      "title": "Bedroom datacentres, Chinese models: Can co-ops save AI from our tech overlords?",
-      "url": "https://www.opendemocracy.net/bedroom-datacentres-chinese-models-can-co-ops-save-ai-from-our-tech-overlords",
-      "published_at": "2026-12-26T17:07:52Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "0fafebcc45b5d542f90ba9119cee98f7bad25e99",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "www.businessinsider.com",
-      "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider",
-      "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-      "published_at": "2026-12-26T17:04:01.262Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "e3ea51107a8f765bb2bf18028f607cf4833fa826",
-      "site_id": "zeli",
-      "site_name": "Zeli",
-      "source": "Hacker News · 24h最热",
-      "title": "Why doesn't the compiler do that?",
-      "url": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that",
-      "published_at": "2026-12-26T17:00:32Z",
-      "first_seen_at": "2026-12-27T01:07:36.990Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "42791d0b7b2e01777d456ad647d21e8e7ad8a9f8",
-      "site_id": "zeli",
-      "site_name": "Zeli",
-      "source": "Hacker News · 24h最热",
-      "title": "My blog does not have DNSSEC any more",
-      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-      "published_at": "2026-12-26T16:48:44Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "7412dd84e5aa6b37bd6688811f52c7eedc1d4fbd",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "github.com",
-      "title": "Show HN: Hench，一组与你协作的 AI 机器人",
-      "url": "http://github.com/carbongotfound/hench",
-      "published_at": "2026-12-26T16:47:50.509Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "bd821e1c7a3e0953bfa82333d80e8839e33f621f",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "news.ycombinator.com",
-      "title": "Ask HN: 哪些编程语言会在 2027 年因编码智能体而消亡？",
-      "url": "https://news.ycombinator.com/item?id=51063118",
-      "published_at": "2026-12-26T16:47:50.502Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "2f6d4dc2e15c8f6a05a41e26b0dd8e784c184393",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "news.ycombinator.com",
-      "title": "极端消费主义软件经济：当令牌取代重复利用",
-      "url": "https://news.ycombinator.com/item?id=51063089",
-      "published_at": "2026-12-26T16:47:50.499Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "f784970388f378827ab36b2c5db3bbd4897dc7b1",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "www.reddit.com",
-      "title": "正在使用 Opus 5.6？立即通过另一家提供商检查你的项目/技能",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
-      "published_at": "2026-12-26T16:47:50.451Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "27b333c9c2b0962081a40e91e04f785008f1ee51",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "github.com",
-      "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "published_at": "2026-12-26T16:47:50.447Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "futurism.com",
-      "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "published_at": "2026-12-26T16:32:15.806Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "hackernews",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://news.ycombinator.com/item?id=51062875",
-      "published_at": "2026-12-26T16:19:19Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "bffd6911032e795fb973be45be12e3191587004f",
-      "site_id": "zeli",
-      "site_name": "Zeli",
-      "source": "Hacker News · 24h最热",
-      "title": "Global Blackboard service outage due to security incident",
-      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-      "published_at": "2026-12-26T16:09:16Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "70641808e62844da80bc3937a8240d84675bbabb",
-      "site_id": "zeli",
-      "site_name": "Zeli",
-      "source": "Hacker News · 24h最热",
-      "title": "How BART (Balanced Routing Tables) works",
-      "url": "https://gaissmai.github.io/bart",
-      "published_at": "2026-12-26T16:00:24Z",
-      "first_seen_at": "2026-12-27T07:59:36.957Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "ea614cd8911fd3f231bd5f9caf516544102a9e9e",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "chromewebstore.google.com",
-      "title": "Show HN: RedactZero – 用于 AI 聊天的本地截图和提示词脱敏工具",
-      "url": "https://chromewebstore.google.com/detail/redactzero-%E2%80%94-hide-secrets/koaojgkkeaellfngaohbljmahchkjaap",
-      "published_at": "2026-12-26T15:59:41.114Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "244c83d97aa14e22d1b75c9b13b594ec3352fab5",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "github.com",
-      "title": "一款可连接真实调制解调器的 V.92 软件调制解调器，以及 BBS",
-      "url": "https://github.com/D-Modem",
-      "published_at": "2026-12-26T15:59:40.531Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "baedd014b6e754a90995c811cbf81362fd789884",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "news.ycombinator.com",
-      "title": "Ask HN: 有人用过 AI 工具帮助孩子学习高中数学吗？",
-      "url": "https://news.ycombinator.com/item?id=51062092",
-      "published_at": "2026-12-26T15:43:31.657Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "c719f446458c7a164b5cc1a9e101e58c1e78ecbd",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "news.ycombinator.com",
-      "title": "使用 DeepSeek API 攻击自己",
-      "url": "https://news.ycombinator.com/item?id=51062079",
-      "published_at": "2026-12-26T15:43:31.654Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T01:07:36.990Z"
-    },
-    {
-      "id": "cbd6b5a1cc69f8eef21eecda8c386d0d4ba49e2b",
-      "site_id": "zeli",
-      "site_name": "Zeli",
-      "source": "Hacker News · 24h最热",
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
-      "published_at": "2026-12-26T15:33:02Z",
-      "first_seen_at": "2026-12-26T21:14:55.865Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "53927de5badf200b9262f8c05c7419c730acf935",
-      "site_id": "zeli",
-      "site_name": "Zeli",
-      "source": "Hacker News · 24h最热",
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "published_at": "2026-12-26T15:29:30Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "c53402ef89f8ea6218fce61f1cc77743a9d69279",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "bit.ly",
-      "title": "Claude 的创作者速成讲解了他如何使用 Claude。以下是 6 条技巧。",
-      "url": "https://bit.ly/4uiV5gu",
-      "published_at": "2026-12-26T15:27:32.338Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "57877f2ad13d7a67e4e91296dc5217a526b00bec",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "finance.yahoo.com",
-      "title": "苹果和沃伦·巴菲特的伯克希尔·哈撒韦是2026年AI交易的最佳对冲标的：今日图表",
-      "url": "https://finance.yahoo.com/markets/article/apple-and-warren-buffetts-berkshire-hathaway-were-the-ai-trades-best-hedges-in-2026-chart-of-the-day-140000019.html",
-      "published_at": "2026-12-26T15:27:32.310Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T21:14:55.865Z"
-    },
-    {
-      "id": "20ac0ddf878d0c8055e7cca1aefa80364eb26581",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "github.com",
-      "title": "Show HN: Manifatura——用于构建智能体的可组合 Rust 库",
-      "url": "https://github.com/manifatura/manifatura",
-      "published_at": "2026-12-26T15:27:32.259Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "51420e3cbc3821528657ac506a116a883f91eab3",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "hackernews",
-      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-      "url": "https://news.ycombinator.com/item?id=51062008",
-      "published_at": "2026-12-26T15:20:23Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "8e00e274fe38e22aae923f0325825196128802ad",
-      "site_id": "zeli",
-      "site_name": "Zeli",
-      "source": "Hacker News · 24h最热",
-      "title": "US warship spotted off Cuba as fears of military strike mount",
-      "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26",
-      "published_at": "2026-12-26T15:18:05Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "eb1aa32d07b160afb6b3e1c09dca3b89d4133bbb",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "www.ynetnews.com",
-      "title": "以色列间谍软件丑闻震动希腊，总理侄子被捕 - Ynetnews",
-      "url": "https://www.ynetnews.com/article/hkkuwk5zxg",
-      "published_at": "2026-12-26T15:11:45.692Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
-    },
-    {
-      "id": "e4ef2f7548dcee9b7966ffd3efb83ca8fece9636",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "dev.to",
-      "title": "我的 SEO 智能体有 24 个标题计数，其中 23 个都错了。Sentry 揭示了问题。代码修复了它。",
-      "url": "https://dev.to/dannwaneri/my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-revealed-it-code-fixed-it-1h27",
-      "published_at": "2026-12-26T15:11:45.648Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-27T15:10:42.508Z"
-    },
-    {
-      "id": "92301ce314291a6b001a01ef19445a3617f555c9",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "github.com",
-      "title": "Show HN: Lodge——Palantir Foundry 的开源替代方案",
-      "url": "https://github.com/lodge-data/lodge",
-      "published_at": "2026-12-26T15:11:45.637Z",
-      "first_seen_at": "2026-12-26T17:10:51.087Z",
-      "last_seen_at": "2026-12-26T17:10:51.087Z"
+      "last_seen_at": "2026-12-27T20:16:57.267Z"
     }
   ]
 }
